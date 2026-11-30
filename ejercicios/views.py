@@ -1,23 +1,32 @@
-from django.shortcuts import render
 from datetime import datetime
 from decimal import Decimal, InvalidOperation
 import json
 from collections import defaultdict
 from django.contrib import messages
 from django.contrib.auth.decorators import login_required
-from django.utils import timezone
 from django.http import JsonResponse, HttpResponse
-from django.views.decorators.http import require_POST
-from reportlab.lib.pagesizes import A4
-from reportlab.lib.colors import HexColor
 from django.shortcuts import render, redirect, get_object_or_404
-
-from .models import (Ejercicio, Pregunta, Opcion, IntentoEjercicio, RespuestaEstudiante, PracticaAuditiva, PracticaLibre, PreguntaPersonalizada)
+from django.utils import timezone
+from django.views.decorators.http import require_POST
+from reportlab.lib.colors import HexColor
+from reportlab.lib.pagesizes import A4
+from .models import (
+    Ejercicio,
+    Pregunta,
+    Opcion,
+    IntentoEjercicio,
+    RespuestaEstudiante,
+    PracticaAuditiva,
+    PracticaLibre,
+    PreguntaPersonalizada,
+)
 from clase.models import Clase
 from docente.models import RecursoMusical
-from notificaciones.services import notificar_nuevo_ejercicio, notificar_calificacion, crear_notificacion
-from django.shortcuts import render, redirect, get_object_or_404
-
+from notificaciones.services import (
+    notificar_nuevo_ejercicio,
+    notificar_calificacion,
+    crear_notificacion,
+)
 def crear_ejercicio(request, clase_id):
     clase = get_object_or_404(Clase, id=clase_id)
     tipo = request.GET.get('tipo', 'quiz')
@@ -1061,3 +1070,54 @@ def guardar_practica_avanzada(request, ejercicio_id):
     except Exception as e:
         logger.warning(f'No se pudo enviar notificación: {e}')
     return JsonResponse({'success': True, 'nota': float(nota), 'aprobado': aprobado, 'aciertos': aciertos, 'total': total, 'porcentaje': round(porcentaje, 1)})
+
+@login_required
+def practicar_personalizado(request):
+    tipo = request.GET.get('tipo', '').strip()
+    preguntas = PreguntaPersonalizada.objects.order_by('-fecha_creacion')
+    if tipo:
+        preguntas = preguntas.filter(tipo_practica=tipo)
+
+    return render(request, 'ejercicios/practicar_personalizado.html', {
+        'preguntas': preguntas,
+        'ejercicios': preguntas,
+        'tipo_seleccionado': tipo,
+        'tipos_practica': PreguntaPersonalizada.TIPO_CHOICES,
+    })
+
+
+@login_required
+@require_POST
+def calificar_practica_personalizada(request):
+    preguntas = PreguntaPersonalizada.objects.order_by('id')
+    total = preguntas.count()
+    aciertos = 0
+    detalle = []
+
+    for pregunta in preguntas:
+        respuesta_enviada = request.POST.get(f'pregunta_{pregunta.id}', '').strip()
+        es_correcta = bool(respuesta_enviada) and respuesta_enviada == pregunta.respuesta_correcta.strip()
+        if es_correcta:
+            aciertos += 1
+
+        detalle.append({
+            'pregunta_id': pregunta.id,
+            'enunciado': pregunta.enunciado,
+            'respuesta_estudiante': respuesta_enviada,
+            'respuesta_correcta': pregunta.respuesta_correcta,
+            'correcta': es_correcta,
+        })
+
+    porcentaje = round((aciertos / total) * 100, 1) if total > 0 else 0
+
+    return render(request, 'ejercicios/practicar_personalizado.html', {
+        'preguntas': preguntas,
+        'ejercicios': preguntas,
+        'resultado_calificacion': {
+            'aciertos': aciertos,
+            'total': total,
+            'porcentaje': porcentaje,
+            'detalle': detalle,
+        },
+        'tipos_practica': PreguntaPersonalizada.TIPO_CHOICES,
+    })
