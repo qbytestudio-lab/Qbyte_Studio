@@ -283,7 +283,7 @@
         </h4>
         <div class="tipos-grid">
             {% for t in resumen_tipos %}
-                {% if t.tipo == 'intervalos' or t.tipo == 'acordes' or t.tipo == 'notas' or t.tipo == 'ritmo' or t.tipo == 'melodia' %}
+                {% if t.tipo == 'intervalos' or t.tipo == 'acordes' or t.tipo == 'escalas' or t.tipo == 'notas' or t.tipo == 'ritmo' or t.tipo == 'melodia' %}
                 <div class="tipo-card">
                     <div class="tipo-header">
                         <span class="tipo-nombre">{{ t.label }}</span>

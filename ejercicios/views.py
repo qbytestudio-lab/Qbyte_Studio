@@ -10,6 +10,7 @@ from django.utils import timezone
 from django.views.decorators.http import require_POST
 from reportlab.lib.colors import HexColor
 from reportlab.lib.pagesizes import A4
+from reportlab.pdfgen import canvas
 from .models import (
     Ejercicio,
     Pregunta,
@@ -573,11 +574,30 @@ def reporte_debilidades(request, clase_id):
 @login_required
 def debilidades_global(request):
     from datetime import timedelta
+
     clase_filtro = request.GET.get('clase', 'todas')
     tipo_filtro = request.GET.get('tipo', 'todos')
     rango_filtro = request.GET.get('rango', '30')
+
     mis_clases = Clase.objects.filter(docente=request.user)
-    practicas_qs = PracticaAuditiva.objects.filter(intento__ejercicio__clase__docente=request.user, intento__ejercicio__tipo__in=['entrenamiento_auditivo', 'entrenamiento_avanzado', 'acordes', 'intervalos', 'escalas']).select_related('intento', 'intento__ejercicio', 'intento__ejercicio__clase', 'intento__estudiante')
+
+    # 1. Prácticas auditivas y avanzadas del docente
+    practicas_qs = PracticaAuditiva.objects.filter(
+        intento__ejercicio__clase__docente=request.user,
+        intento__ejercicio__tipo__in=[
+            'entrenamiento_auditivo',
+            'entrenamiento_avanzado',
+            'acordes',
+            'intervalos',
+            'escalas',
+        ],
+    ).select_related(
+        'intento',
+        'intento__ejercicio',
+        'intento__ejercicio__clase',
+        'intento__estudiante',
+    )
+
     if clase_filtro != 'todas':
         practicas_qs = practicas_qs.filter(intento__ejercicio__clase_id=clase_filtro)
     if tipo_filtro != 'todos':
@@ -589,10 +609,30 @@ def debilidades_global(request):
             practicas_qs = practicas_qs.filter(intento__fecha_envio__gte=desde)
         except (ValueError, TypeError):
             pass
+
     practicas = list(practicas_qs)
-    intentos_interactivos_qs = IntentoEjercicio.objects.filter(ejercicio__clase__docente=request.user, ejercicio__tipo__in=['acordes', 'intervalos', 'escalas'], calificacion__isnull=True).select_related('ejercicio', 'ejercicio__clase', 'estudiante').prefetch_related('respuestas__pregunta', 'respuestas__opcion_seleccionada')
+
+    # 2. Intentos interactivos (acordes, intervalos, escalas) — calificados y pendientes
+    tipos_interactivos = ['acordes', 'intervalos', 'escalas']
+    intentos_interactivos_qs = IntentoEjercicio.objects.filter(
+        ejercicio__clase__docente=request.user,
+        ejercicio__tipo__in=tipos_interactivos,
+    ).select_related(
+        'ejercicio',
+        'ejercicio__clase',
+        'estudiante',
+    ).prefetch_related(
+        'respuestas__pregunta',
+        'respuestas__opcion_seleccionada',
+    )
+
     if clase_filtro != 'todas':
         intentos_interactivos_qs = intentos_interactivos_qs.filter(ejercicio__clase_id=clase_filtro)
+    if tipo_filtro != 'todos':
+        if tipo_filtro in tipos_interactivos:
+            intentos_interactivos_qs = intentos_interactivos_qs.filter(ejercicio__tipo=tipo_filtro)
+        else:
+            intentos_interactivos_qs = intentos_interactivos_qs.none()
     if rango_filtro != 'todo':
         try:
             dias = int(rango_filtro)
@@ -600,77 +640,303 @@ def debilidades_global(request):
             intentos_interactivos_qs = intentos_interactivos_qs.filter(fecha_envio__gte=desde)
         except (ValueError, TypeError):
             pass
+
+    intentos_interactivos = list(intentos_interactivos_qs)
+
+    # 3. Otros ejercicios evaluables de clase (quiz, video_quiz, etc.)
+    tipos_excluidos_otros = [
+        'entrenamiento_auditivo',
+        'entrenamiento_avanzado',
+        'acordes',
+        'intervalos',
+        'escalas',
+    ]
+    intentos_otros_qs = IntentoEjercicio.objects.filter(
+        ejercicio__clase__docente=request.user,
+    ).exclude(
+        ejercicio__tipo__in=tipos_excluidos_otros,
+    ).select_related(
+        'ejercicio',
+        'ejercicio__clase',
+        'estudiante',
+    ).prefetch_related(
+        'respuestas__pregunta',
+        'respuestas__opcion_seleccionada',
+    )
+
+    if clase_filtro != 'todas':
+        intentos_otros_qs = intentos_otros_qs.filter(ejercicio__clase_id=clase_filtro)
+    if tipo_filtro != 'todos':
+        if tipo_filtro in tipos_excluidos_otros:
+            intentos_otros_qs = intentos_otros_qs.none()
+        else:
+            intentos_otros_qs = intentos_otros_qs.filter(ejercicio__tipo=tipo_filtro)
+    if rango_filtro != 'todo':
+        try:
+            dias = int(rango_filtro)
+            desde = timezone.now() - timedelta(days=dias)
+            intentos_otros_qs = intentos_otros_qs.filter(fecha_envio__gte=desde)
+        except (ValueError, TypeError):
+            pass
+
+    intentos_otros = list(intentos_otros_qs)
+
+    # Contadores generales
     estudiantes_unicos = set(p.intento.estudiante_id for p in practicas)
     clases_unicas = set(p.intento.ejercicio.clase_id for p in practicas)
     total_aciertos = sum(p.aciertos for p in practicas)
     total_preguntas = sum(p.total_preguntas for p in practicas)
-    for intento in intentos_interactivos_qs:
-        estudiantes_unicos.add(intento.estudiante_id)
-        clases_unicas.add(intento.ejercicio.clase_id)
-        for resp in intento.respuestas.all():
-            total_preguntas += 1
-            if resp.opcion_seleccionada and getattr(resp.opcion_seleccionada, 'es_correcta', False):
-                total_aciertos += 1
-    practicas_total = len(practicas) + intentos_interactivos_qs.count()
-    promedio_global = round((total_aciertos / total_preguntas) * 100, 1) if total_preguntas > 0 else 0
-    analisis = defaultdict(lambda: {'fallos': 0, 'aciertos': 0, 'confusiones': defaultdict(int), 'clases': set()})
+
+    analisis = defaultdict(
+        lambda: {
+            'fallos': 0,
+            'aciertos': 0,
+            'confusiones': defaultdict(int),
+            'clases': set(),
+        }
+    )
+
+    por_estudiante = defaultdict(
+        lambda: {
+            'aciertos': 0,
+            'total': 0,
+            'practicas': 0,
+            'estudiante': None,
+        }
+    )
+
+    tipos_contador = defaultdict(lambda: {'practicas': 0, 'aciertos': 0, 'total': 0})
+    por_clase = defaultdict(lambda: {'aciertos': 0, 'total': 0, 'practicas': 0, 'clase': None})
+
     for p in practicas:
         detalle = p.detalle_respuestas or []
-        clase_nombre = p.intento.ejercicio.clase.nombre
-        for r in detalle:
-            correcta = r.get('correcta', '').strip()
-            respuesta = r.get('respuesta', '').strip()
-            acerto = r.get('acerto', False)
-            if not correcta: continue
-            analisis[correcta]['clases'].add(clase_nombre)
-            if acerto: analisis[correcta]['aciertos'] += 1
-            else:
-                analisis[correcta]['fallos'] += 1
-                if respuesta: analisis[correcta]['confusiones'][respuesta] += 1
-    for intento in intentos_interactivos_qs:
-        clase_nombre = intento.ejercicio.clase.nombre
-        for resp in intento.respuestas.all():
-            if resp.pregunta:
-                target_nombre = resp.pregunta.enunciado
-                analisis[target_nombre]['clases'].add(clase_nombre)
-                es_correcta = resp.opcion_seleccionada and getattr(resp.opcion_seleccionada, 'es_correcta', False)
-                if es_correcta: analisis[target_nombre]['aciertos'] += 1
-                else:
-                    analisis[target_nombre]['fallos'] += 1
-                    if resp.opcion_seleccionada: analisis[target_nombre]['confusiones'][resp.opcion_seleccionada.texto_opcion] += 1
-    debilidades = []
-    for nombre, data in analisis.items():
-        total = data['fallos'] + data['aciertos']
-        if total == 0: continue
-        pct_error = round((data['fallos'] / total) * 100, 1)
-        confusiones_top = sorted(data['confusiones'].items(), key=lambda x: -x[1])[:3]
-        debilidades.append({'nombre': nombre, 'total': total, 'fallos': data['fallos'], 'aciertos': data['aciertos'], 'porcentaje_error': pct_error, 'porcentaje_acierto': round(100 - pct_error, 1), 'clases': sorted(list(data['clases'])), 'confusiones': [{'respuesta': c[0], 'veces': c[1]} for c in confusiones_top]})
-    debilidades.sort(key=lambda x: -x['porcentaje_error'])
-    top_debilidades = debilidades[:10]
-    dominadas = [d for d in debilidades if d['porcentaje_error'] < 30 and d['total'] >= 1][:8]
-    por_estudiante = defaultdict(lambda: {'aciertos': 0, 'total': 0, 'practicas': 0, 'estudiante': None})
-    for p in practicas:
+        clase_obj = p.intento.ejercicio.clase
+        clase_nombre = clase_obj.nombre
         eid = p.intento.estudiante_id
+        tipo_p = p.tipo_practica or p.intento.ejercicio.tipo
+
+        clases_unicas.add(clase_obj.id)
+        estudiantes_unicos.add(eid)
+
+        tipos_contador[tipo_p]['practicas'] += 1
+        tipos_contador[tipo_p]['aciertos'] += p.aciertos
+        tipos_contador[tipo_p]['total'] += p.total_preguntas
+
+        por_clase[clase_obj.id]['clase'] = clase_obj
+        por_clase[clase_obj.id]['practicas'] += 1
+        por_clase[clase_obj.id]['aciertos'] += p.aciertos
+        por_clase[clase_obj.id]['total'] += p.total_preguntas
+
         por_estudiante[eid]['aciertos'] += p.aciertos
         por_estudiante[eid]['total'] += p.total_preguntas
         por_estudiante[eid]['practicas'] += 1
         por_estudiante[eid]['estudiante'] = p.intento.estudiante
-    for intento in intentos_interactivos_qs:
+
+        for r in detalle:
+            correcta = (r.get('correcta') or '').strip()
+            respuesta = (r.get('respuesta') or '').strip()
+            acerto = bool(r.get('acerto', False))
+            if not correcta:
+                continue
+            analisis[correcta]['clases'].add(clase_nombre)
+            if acerto:
+                analisis[correcta]['aciertos'] += 1
+            else:
+                analisis[correcta]['fallos'] += 1
+                if respuesta:
+                    analisis[correcta]['confusiones'][respuesta] += 1
+
+    for intento in intentos_interactivos + intentos_otros:
+        clase_obj = intento.ejercicio.clase
+        clase_nombre = clase_obj.nombre
         eid = intento.estudiante_id
+        tipo_ej = intento.ejercicio.tipo
+
+        estudiantes_unicos.add(eid)
+        clases_unicas.add(clase_obj.id)
+
+        tipos_contador[tipo_ej]['practicas'] += 1
+        por_clase[clase_obj.id]['clase'] = clase_obj
+        por_clase[clase_obj.id]['practicas'] += 1
+
         por_estudiante[eid]['practicas'] += 1
         por_estudiante[eid]['estudiante'] = intento.estudiante
-        for resp in intento.respuestas.all():
+
+        resps = list(intento.respuestas.all())
+        if resps:
+            for resp in resps:
+                total_preguntas += 1
+                por_estudiante[eid]['total'] += 1
+                tipos_contador[tipo_ej]['total'] += 1
+                por_clase[clase_obj.id]['total'] += 1
+
+                es_correcta = bool(
+                    resp.opcion_seleccionada
+                    and getattr(resp.opcion_seleccionada, 'es_correcta', False)
+                )
+                if es_correcta:
+                    total_aciertos += 1
+                    por_estudiante[eid]['aciertos'] += 1
+                    tipos_contador[tipo_ej]['aciertos'] += 1
+                    por_clase[clase_obj.id]['aciertos'] += 1
+
+                if resp.pregunta:
+                    target_nombre = resp.pregunta.enunciado
+                    analisis[target_nombre]['clases'].add(clase_nombre)
+                    if es_correcta:
+                        analisis[target_nombre]['aciertos'] += 1
+                    else:
+                        analisis[target_nombre]['fallos'] += 1
+                        if resp.opcion_seleccionada:
+                            analisis[target_nombre]['confusiones'][resp.opcion_seleccionada.texto_opcion] += 1
+        elif intento.calificacion is not None:
+            proporcion = max(0.0, min(1.0, float(intento.calificacion) / 5.0))
+            total_preguntas += 1
             por_estudiante[eid]['total'] += 1
-            if resp.opcion_seleccionada and getattr(resp.opcion_seleccionada, 'es_correcta', False):
-                por_estudiante[eid]['aciertos'] += 1
+            tipos_contador[tipo_ej]['total'] += 1
+            por_clase[clase_obj.id]['total'] += 1
+
+            total_aciertos += proporcion
+            por_estudiante[eid]['aciertos'] += proporcion
+            tipos_contador[tipo_ej]['aciertos'] += proporcion
+            por_clase[clase_obj.id]['aciertos'] += proporcion
+
+            target_nombre = f"{intento.ejercicio.get_tipo_display()} - {intento.ejercicio.titulo}"
+            analisis[target_nombre]['clases'].add(clase_nombre)
+            if intento.aprobado:
+                analisis[target_nombre]['aciertos'] += 1
+            else:
+                analisis[target_nombre]['fallos'] += 1
+
+    practicas_total = len(practicas) + len(intentos_interactivos) + len(intentos_otros)
+    promedio_global = round((total_aciertos / total_preguntas) * 100, 1) if total_preguntas > 0 else 0
+
+    debilidades = []
+    for nombre, data in analisis.items():
+        total = data['fallos'] + data['aciertos']
+        if total == 0:
+            continue
+        pct_error = round((data['fallos'] / total) * 100, 1)
+        confusiones_top = sorted(data['confusiones'].items(), key=lambda x: -x[1])[:3]
+        debilidades.append(
+            {
+                'nombre': nombre,
+                'total': total,
+                'fallos': data['fallos'],
+                'aciertos': data['aciertos'],
+                'porcentaje_error': pct_error,
+                'porcentaje_acierto': round(100 - pct_error, 1),
+                'clases': sorted(list(data['clases'])),
+                'confusiones': [{'respuesta': c[0], 'veces': c[1]} for c in confusiones_top],
+            }
+        )
+
+    debilidades.sort(key=lambda x: -x['porcentaje_error'])
+    top_debilidades = debilidades[:10]
+    dominadas = [d for d in debilidades if d['porcentaje_error'] < 30 and d['total'] >= 1][:8]
+
+    sugerencias = []
+    a_reforzar = [d for d in debilidades if d['porcentaje_error'] >= 50][:3]
+    if a_reforzar:
+        nombres_reforzar = ', '.join(d['nombre'] for d in a_reforzar)
+        sugerencias.append(
+            {
+                'icono': 'exclamation-triangle-fill',
+                'tipo': 'danger',
+                'texto': f'Refuerza en tus clases: {nombres_reforzar}',
+            }
+        )
+    if dominadas:
+        nombres_dom = ', '.join(d['nombre'] for d in dominadas[:3])
+        sugerencias.append(
+            {
+                'icono': 'check-circle-fill',
+                'tipo': 'success',
+                'texto': f'Dominan con buen rendimiento: {nombres_dom}',
+            }
+        )
+
+    etiquetas_extra = {
+        'escalas': 'Escalas',
+        'quiz': 'Quiz',
+        'video_quiz': 'Video + Quiz',
+    }
+    resumen_tipos = []
+    for tipo_clave, data in tipos_contador.items():
+        if data['total'] <= 0:
+            continue
+        pct = round((data['aciertos'] / data['total']) * 100, 1)
+        label = dict(PracticaAuditiva.TIPO_CHOICES).get(
+            tipo_clave,
+            etiquetas_extra.get(tipo_clave, tipo_clave.replace('_', ' ').capitalize()),
+        )
+        resumen_tipos.append(
+            {
+                'tipo': tipo_clave,
+                'label': label,
+                'practicas': data['practicas'],
+                'aciertos': round(data['aciertos'], 1),
+                'total': round(data['total'], 1),
+                'porcentaje': pct,
+            }
+        )
+    resumen_tipos.sort(key=lambda x: x['porcentaje'])
+
+    comparativa_clases = []
+    for cid, data in por_clase.items():
+        if not data['clase'] or data['total'] <= 0:
+            continue
+        pct = round((data['aciertos'] / data['total']) * 100, 1)
+        comparativa_clases.append(
+            {
+                'clase': data['clase'],
+                'porcentaje': pct,
+                'practicas': data['practicas'],
+                'aciertos': round(data['aciertos'], 1),
+                'total': round(data['total'], 1),
+            }
+        )
+    comparativa_clases.sort(key=lambda x: x['porcentaje'])
+
     top_estudiantes = []
     for eid, data in por_estudiante.items():
-        if data['total'] == 0: continue
+        if data['total'] == 0:
+            continue
         pct = round((data['aciertos'] / data['total']) * 100, 1)
-        top_estudiantes.append({'estudiante': data['estudiante'], 'porcentaje': pct, 'practicas': data['practicas']})
+        top_estudiantes.append(
+            {
+                'estudiante': data['estudiante'],
+                'porcentaje': pct,
+                'practicas': data['practicas'],
+            }
+        )
+
     top_estudiantes.sort(key=lambda x: -x['porcentaje'])
     top_estudiantes = top_estudiantes[:5]
-    context = {'mis_clases': mis_clases, 'practicas_total': len(practicas) + intentos_interactivos_qs.count(), 'estudiantes_total': len(estudiantes_unicos), 'clases_total': len(clases_unicas), 'promedio_global': promedio_global, 'top_debilidades': top_debilidades, 'dominadas': dominadas, 'top_estudiantes': top_estudiantes, 'clase_filtro': clase_filtro, 'tipo_filtro': tipo_filtro, 'rango_filtro': rango_filtro, 'tipos_disponibles': PracticaAuditiva.TIPO_CHOICES}
+
+    tipos_completos = list(PracticaAuditiva.TIPO_CHOICES) + [
+        ('escalas', 'Escalas'),
+        ('quiz', 'Quiz'),
+        ('video_quiz', 'Video + Quiz'),
+    ]
+
+    context = {
+        'mis_clases': mis_clases,
+        'practicas_total': practicas_total,
+        'estudiantes_total': len(estudiantes_unicos),
+        'clases_total': len(clases_unicas),
+        'promedio_global': promedio_global,
+        'sugerencias': sugerencias,
+        'top_debilidades': top_debilidades,
+        'dominadas': dominadas,
+        'comparativa_clases': comparativa_clases,
+        'resumen_tipos': resumen_tipos,
+        'top_estudiantes': top_estudiantes,
+        'clase_filtro': clase_filtro,
+        'tipo_filtro': tipo_filtro,
+        'rango_filtro': rango_filtro,
+        'tipos_disponibles': tipos_completos,
+    }
     return render(request, 'ejercicios/debilidades_global.html', context)
 
 @login_required
