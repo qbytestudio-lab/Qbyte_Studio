@@ -1,0 +1,2510 @@
+[
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$600000$I2YCxaWvjy1ARofd0Rzuli$YNchbw+HqD19Xdz8q0R6WPy4akg/Y+w6RixzUNYw4Hc=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "Lalalal",
+    "first_name": "Dilan",
+    "last_name": "Munoz",
+    "email": "lalala@gmail.com",
+    "is_staff": false,
+    "is_active": false,
+    "date_joined": "2026-10-29T23:08:57.078Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$600000$lqOAgpU8C5gCVaqPqGNzSW$94IDhRG9t+b3rP/7zq27a3Xh6/KTR2lyCJwfVrDIXn8=",
+    "last_login": "2026-11-30T23:45:20.935Z",
+    "is_superuser": false,
+    "username": "Fercho17",
+    "first_name": "Adrian",
+    "last_name": "Delgado",
+    "email": "mararay2006@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-09-02T12:39:46.915Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$600000$GF0RNDmAD2DJXJCgd4O5dj$Ox3Ps5qTLy9Zt6HMnunZvssSGit769QQtNWRzXQm7U4=",
+    "last_login": "2026-11-30T23:19:16.915Z",
+    "is_superuser": false,
+    "username": "Riasgremory17",
+    "first_name": "Rias",
+    "last_name": "Gremory",
+    "email": "pepe1@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-09-02T13:00:07.898Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$600000$ytvPE2tmAZzUNnI9JwWXKx$RTugHWzvEyBCrEFfhZvnDaesG6+UYguCuWX2ol9diRY=",
+    "last_login": "2026-11-12T14:13:57.298Z",
+    "is_superuser": false,
+    "username": "ichigo",
+    "first_name": "kurosaki",
+    "last_name": "ichigo",
+    "email": "notlinichigo@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-09-02T13:31:08.182Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$600000$l1nR4aG89vPFdwbevbaDMq$hG5OF4SRJzEpBtJ+Rjgi5yrIo/WFKVLdlOeYeYYRVgE=",
+    "last_login": "2026-11-30T23:38:57.836Z",
+    "is_superuser": false,
+    "username": "dylan18",
+    "first_name": "dylan",
+    "last_name": "muñoz",
+    "email": "dylannn0427@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-09-14T22:12:34.118Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$600000$V9OAlVES8mQiC96fjAklip$b/KMlV3L4tZEiYkfpeKAkXSkMh9uSYmh8LmncWMy14U=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "dilan1",
+    "first_name": "prueba",
+    "last_name": "mooo",
+    "email": "QbyteStudio@gmail.com",
+    "is_staff": false,
+    "is_active": false,
+    "date_joined": "2026-09-14T22:26:49.403Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "!QwgH9JU9NDgFbpjwEHhDvpG9IvjFJZjJIZ6lQykl",
+    "last_login": "2026-09-16T12:26:37.603Z",
+    "is_superuser": false,
+    "username": "dilan",
+    "first_name": "Dilan",
+    "last_name": "Muñoz",
+    "email": "dilanmunoz671@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-09-16T12:26:37.563Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$600000$smkQwthQKKMRoNNrGU9np3$9bEuLBIwTYysDI+XnLgBLe19hR3XVl10/z89abxvsdk=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "Jimenitha",
+    "first_name": "Jimena",
+    "last_name": "Hernández",
+    "email": "jimena@gmail.com",
+    "is_staff": false,
+    "is_active": false,
+    "date_joined": "2026-11-10T15:21:38.408Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$600000$FQJrNJgH3hQZiybVHg7jpK$116BrGAk6Y1EBmjChxkZkqMIAkEHtkw4Am2/rgBO8Uo=",
+    "last_login": "2026-11-12T13:55:19.624Z",
+    "is_superuser": false,
+    "username": "santiagoencodigo",
+    "first_name": "santiago",
+    "last_name": "muñeton",
+    "email": "www.munetonsantiago@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-11-10T15:50:59.331Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$600000$MnGPkwiXhANuLUJdBVjn6m$v3uAPrF524qnnu14CkLps8vGoNKYRkhEg/WwC9Ln2XQ=",
+    "last_login": "2026-11-10T15:58:30.399Z",
+    "is_superuser": false,
+    "username": "elsanti",
+    "first_name": "jorgino",
+    "last_name": "yogoyogo",
+    "email": "yefersonidarraga7@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-11-10T15:51:03.921Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$600000$YuCkgJxZJJ9Og2NF4qOFf4$G9F05fxdva6Pp0cWDwS9Ws+vRYTUpSWVTa8gOgMZorM=",
+    "last_login": "2026-11-10T15:57:56.895Z",
+    "is_superuser": false,
+    "username": "paguanis",
+    "first_name": "fabiana",
+    "last_name": "paguana",
+    "email": "jorgeformulaone@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-11-10T15:56:59.856Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$600000$aY96inhjzwHBfVQNgMyUVu$/g+uWtSE5ir1lB1Py89lZZxTyVYy25vJUWleJ5dB7Cc=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "Carlos",
+    "first_name": "Carlos",
+    "last_name": "Martinez",
+    "email": "martinez@gmail.com",
+    "is_staff": false,
+    "is_active": false,
+    "date_joined": "2026-11-10T15:59:09.280Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$600000$ZI0utdNMAh42wvsVEWPT1h$kaXtsAbb+BaUz5BsACT/O8+XImCEpeI93YgeQcxjF00=",
+    "last_login": "2026-11-10T16:01:21.405Z",
+    "is_superuser": false,
+    "username": "jimenaa",
+    "first_name": "rosa",
+    "last_name": "hernandez",
+    "email": "jimenher12@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-11-10T16:00:04.050Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$600000$RteSUq1aM5vhuZj3orTOZH$CAyln5zmcLvEVzoUPGBg9eoY3J3TYdBZkgiPPRX+uHA=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "Pepe17",
+    "first_name": "pepe",
+    "last_name": "pepe",
+    "email": "jobes81653@nbasweeps.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-11-12T14:58:32.800Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$600000$lSKLaH6K0BD9i12MP2lHH5$z820LbgtPY7RtXO3uqKY9PlapNFbyy/jtn5bLLMNtWQ=",
+    "last_login": "2026-11-30T23:28:45.846Z",
+    "is_superuser": true,
+    "username": "Feradrian17",
+    "first_name": "",
+    "last_name": "",
+    "email": "mararay2006@gmail.com",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-11-30T23:28:12.427Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "238cxal5nvcyywolyy65o7kpzjvsiqyf",
+  "fields": {
+    "session_data": "e30:1xQoGX:SIqJv4PItUYkRvE-aVpDlxhGuukf-j8Czt7SCYG3ZH8",
+    "expire_date": "2026-11-24T16:00:09.414Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "2grcgl4pdkd8ow1mipvsbws07itfzw9f",
+  "fields": {
+    "session_data": ".eJxVjMsOwiAQRf-FtSEwlSm4dN9vIDxmpGogKe3K-O_apAvd3nPOfQkftrX4rdPi5ywuAsTpd4shPajuIN9DvTWZWl2XOcpdkQftcmqZntfD_TsooZdv7RSQhpE0syI22mXMQMyIgbMblGYco03ank2MgwJULjI5ZXkwCcGI9wftIjff:1xWJCb:B04IkOGnq7hWEfrzL_wWwVrLI4vx9vmrgYtFt0PqWfY",
+    "expire_date": "2026-12-09T20:02:49.412Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "2v2npwjtrqr01cuftt8dilz96es2wb6a",
+  "fields": {
+    "session_data": ".eJxVjLsOwjAMAP_FM4pk08ZJR3a-oXJihxRQK_UxVfw7qtQB1rvT7dDLttZ-W2zuB4UOEC6_LEl-2XgIfcr4mFyexnUekjsSd9rF3Se19-1s_wZVlgodmMTEKG1RMmzIWxNLRsqFA7JRxiSpZVZULp6C18ilDZRDREUKV_h8Afi5N-c:1x2WLL:kO4SzbM7k_QIIlfIUHnAMKFr2LritZzgZZwqf1wM1Pk",
+    "expire_date": "2026-09-18T16:00:43.428Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "3fpbmolxx4dtf57uciqv2wn5yffentlo",
+  "fields": {
+    "session_data": ".eJxVjDEOgzAMAP_iuYoCjknD2J03RI6dFNoKJAJT1b9XSAztene6N0TetzHuNa9xUugB4fLLEsszz4fQB8_3xcgyb-uUzJGY01YzLJpft7P9G4xcR-iBJQgxNeTUWhHySOiwUWc5-eItdc5JW0qbEl4bRe5aslnRE2sIOcDnC9cMN5Q:1x1nhR:xUpS5gZW51kmUF8juXYCQ1WKqMrcLLfS9WF8iLQuk9o",
+    "expire_date": "2026-09-16T16:20:33.295Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "3i6bgofj24j824dn4ri42y64kh3pxd1u",
+  "fields": {
+    "session_data": ".eJxVjMsOwiAQRf-FtSEwlSm4dN9vIDxmpGogKe3K-O_apAvd3nPOfQkftrX4rdPi5ywuAsTpd4shPajuIN9DvTWZWl2XOcpdkQftcmqZntfD_TsooZdv7RSQhpE0syI22mXMQMyIgbMblGYco03ank2MgwJULjI5ZXkwCcGI9wftIjff:1xWFsd:oNfTJvauu5G1nZKuCFgggSP0vthuf2iRpN1GO8Q8x08",
+    "expire_date": "2026-12-09T16:29:59.124Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "4dkbom5bolcxwnf1l6d51sus2slnb6a3",
+  "fields": {
+    "session_data": ".eJxVjMEOwiAQRP-FsyFLWyp49O43kGV3kaqBpLQn47_bJj3obTLvzbxVwHXJYW0yh4nVRVl1-u0i0lPKDviB5V411bLMU9S7og_a9K2yvK6H-3eQseVtTdhFSA5TMr4DJw7N6Nk6ckYiQOx9fwbashgEskxpgBHYOEmWaLDq8wX8HDh_:1xOezO:L9Yh1e9MJeV6Gr7jvp-irPuI_nROkwABsiuSrcYTy4s",
+    "expire_date": "2026-11-18T17:41:34.866Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "4hqxo58frmxppeubb2vlji3doylud7qq",
+  "fields": {
+    "session_data": ".eJxVjLsOwjAMAP_FM4ocaiVuR3a-obKdhBRQK_UxVfw7qtQB1rvT7dDLttZ-W_LcDwk6ILj8MhV75fEQ6SnjY3I2jes8qDsSd9rF3aeU37ez_RtUWSp0oIVRzYuhNYjC8coYMBOFmChqy2a-idKQ18IhsKdAhVBiq1kzC3y-2Jw3mw:1x68hw:UJmm8Pq2mMcp5eNAQ2f5cBXobSc2Ao2k526XTLaArSI",
+    "expire_date": "2026-09-28T15:35:00.245Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "5gng5dcyw1e97a8v55044pgwe239nttb",
+  "fields": {
+    "session_data": ".eJxVjDEOwjAMRe-SGUWyaeqEkZ0zVE7skAJKpaadKu4OlTrA-t97fzMDr0sZ1qbzMIq5GDCn3y1yemrdgTy43iebprrMY7S7Yg_a7G0SfV0P9--gcCvfWjlEAnZZUKHDXruQE2DK5IEUE0SOjkhAKPfoewmUncfkAwigP5v3B_i5N-c:1x1kgW:kOJEDY1Yy5ZYNYdoxlHZwfgHXXbSj-Q3LQ0JdDHtDn0",
+    "expire_date": "2026-09-16T13:07:24.515Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "dw8g1pqogcob50it3e3cm2hl8fddkhj6",
+  "fields": {
+    "session_data": ".eJxVjN1ugjAYQN_luyakYNcW7ubicK4SdeL-spC2FEWRmrayMOO7L0t2sd2ec3IuUIqz35Vnp23ZVJAChuAvk0IddPcjqr3otiZUpvO2keFPEv5aF85Npdvxb_tvsBNuBynImiGpIqGQGiEkGI0ZIkhjTGiFqUyYUtGIihGOZM0IYREmuMZI0ERqqZmAAJxRjWiFUubc-dJ54bWD9AJ3aqLnn33-mMhNv2gySN8vcLJGaecghdZsmw4CqIQXkHbntg3gdFC6VKbSZa9tUzfaQgrGjtFNPa35dMbz1WaSv9ldRjIiY4lJXrTFc7EdeIHLU7SeFpl_5X0uMv5w62enB8-4HOiycdFyszKL43FO9twuJst-zYv9IYnfLOfyS-Tsflgfs-HlOF4-DuOKZ1_mabbSKxfBNYgoS_AIYRaHCbmhNCYf1-s3beuKIg:1x6Gby:8wZN1Qa_02xUMagKZ1zRrYXgIMTkifqMsEfmtSVFm20",
+    "expire_date": "2026-09-29T00:01:22.966Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "eazlc33602kcrxirtofnrvcinxn2rsk3",
+  "fields": {
+    "session_data": ".eJw1i7EKgDAMBX8lvLmICC5-h1sjJWjQiq1idBL_XR1cbrjjLoSkZjKqoYH3jBBmW_NvGY5KR1XtiNGe1J-aD6FJyOKwki4xxSyD0KZ7kvxGTR-Kb2Qwug73A8cjIdQ:1xQndF:ESdFhWB18XRsj5zmzKOjZdyOTgYH1hEKGCv19Ug9mPY",
+    "expire_date": "2026-11-24T15:19:33.534Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "ggtc1ub577yp7xzzke64wiok9tvjeyvj",
+  "fields": {
+    "session_data": ".eJxVj1tPAjEUhP9Ln3Gz3XbLLm8SROQi4gVvMc3Z0-JWyha2RYKG_25NfPHxzDdzMvNNvEMDFhDdvgnSBwjak9432W52dVofnie3T4NLz29I7zWKrUPtIyfWvZuGdIiCAKTX7K3tkO0atUSntPzUrVkZ3UbjNYwXF4-VwcG4aJwdlrpwL3ox7w-daPm4srsBm6fp9qov-exDwLIAvC45b214pE9H-XBWpkuzfpbN9PhFh3Y0OUxu9MrdHe92eL9RuDHLUShH6-Om3fFzxxZzFaazPp-uppdedsmpQ7slZ1lesDyhvMiLLH87dYiEfajl3utWGhWL0pT8EyvAtW5-ifqA5t0l6JrQmir5tSR_1CezuNf2_7z_HtTg65jmTDDKUNGSZYopKkCJsttlBQqaQilEzhFTBEGrWK3IQMcj48i5iCEQ5PQDh5eKCg:1xQoBw:ivxHA9ypNlL3KDsMbeeub74VPBgumzNnR9fcbZnTc9c",
+    "expire_date": "2026-11-24T15:55:24.925Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "gjks8piy30xsw7sqkw8qj52gi6evxzwu",
+  "fields": {
+    "session_data": ".eJxVjMEOwiAQRP-FsyFLWyp49O43kGV3kaqBpLQn47_bJj3obTLvzbxVwHXJYW0yh4nVRVl1-u0i0lPKDviB5V411bLMU9S7og_a9K2yvK6H-3eQseVtTdhFSA5TMr4DJw7N6Nk6ckYiQOx9fwbashgEskxpgBHYOEmWaLDq8wX8HDh_:1xMbUQ:HBYfO4-3ketxg8_QS4qczblFuoJoHmduxRihDePNQnI",
+    "expire_date": "2026-11-13T01:33:06.651Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "gukgqbpxw5ofn8gxhp9hoypye4t6d7go",
+  "fields": {
+    "session_data": "e30:1xQoE4:aF9h21Qu939-DCK33inymwcEypCK2qOsKl-luXIS4P8",
+    "expire_date": "2026-11-24T15:57:36.640Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "i8kcc77y7uc0zco692hjr65cc1678sc1",
+  "fields": {
+    "session_data": "e30:1xQo8N:167qSuqfZMWmYAc4AO0hmcArXUn8OODmEaUNzD4EZdg",
+    "expire_date": "2026-11-24T15:51:43.418Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "ibe8ixdqbpuqp7uwo3z853tn5p6n8thp",
+  "fields": {
+    "session_data": ".eJxVjMEOwiAQRP-FsyFLWyp49O43kGV3kaqBpLQn47_bJj3obTLvzbxVwHXJYW0yh4nVRVl1-u0i0lPKDviB5V411bLMU9S7og_a9K2yvK6H-3eQseVtTdhFSA5TMr4DJw7N6Nk6ckYiQOx9fwbashgEskxpgBHYOEmWaLDq8wX8HDh_:1xNswS:Vq_kiJhx9-CVrt7iiBLJ79kL5f9WvnzmeyI4L2gkk1o",
+    "expire_date": "2026-11-16T14:23:20.956Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "lebolfigir664kesmvizcjgqocozgmyh",
+  "fields": {
+    "session_data": ".eJxVjEEOwiAQRe_C2hAY6RRcuu8ZCAyMVA0kpV0Z765NutDtf-_9l_BhW4vfel78nMRFaHH63WKgR647SPdQb01Sq-syR7kr8qBdTi3l5_Vw_w5K6OVbg9UYM6Y4MmeNI2TDAE5BZBVMGgiRB4ojqkCsyZ4JzcDJggNnlELx_gDxGzfW:1x9MXH:oXyxZ69Sfq53uPlnoCGnwWGW6lXsNKCBJ1Jifg9aEIY",
+    "expire_date": "2026-10-07T12:57:19.687Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "mof9g6tmm68klb4m2ufkrfk4vzn8y5o1",
+  "fields": {
+    "session_data": ".eJxVjLsOwjAMAP_FM4ocaiVuR3a-obKdhBRQK_UxVfw7qtQB1rvT7dDLttZ-W_LcDwk6ILj8MhV75fEQ6SnjY3I2jes8qDsSd9rF3aeU37ez_RtUWSp0oIVRzYuhNYjC8coYMBOFmChqy2a-idKQ18IhsKdAhVBiq1kzC3y-2Jw3mw:1x3gIm:f2X9wwEOzT64L6wtCP0F1rxEwiblAqs3InN0yBgJMd4",
+    "expire_date": "2026-09-21T20:50:52.544Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "ns9ppaldh0pfyour6ckxupju33cxx43b",
+  "fields": {
+    "session_data": ".eJxVjLsOAiEQAP-F2hAeEhZLe7-BLOwipwaS464y_rshuULbmcm8RcR9q3EfvMaFxEUYcfplCfOT2xT0wHbvMve2rUuSM5GHHfLWiV_Xo_0bVBx1bp1WRgdENMAZC0MBSBoDWchFZeWLJ2JK4MGCcR6TV9YpE87BQ1bi8wX0Rjfc:1x3lC5:obKhOBVM51zS0SmLW7_7-0ZHbOlI7_4t2OSx1x8u_h4",
+    "expire_date": "2026-09-22T02:04:17.852Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "qe1906o72b96bn7lq87yngsegpuid37o",
+  "fields": {
+    "session_data": ".eJxVjDsOwjAQBe_iGlm2_F1Kes5g7dprHECOFCcV4u4QKQW0b2beSyTc1pa2wUuaijgLbcXpdyTMD-47KXfst1nmua_LRHJX5EGHvM6Fn5fD_TtoONq3puwiUQgRqva6ZufQR9DBOwtUXWQLMTCabJTxqACiRSZiAyXkolC8PwFnOCo:1xQoIN:zhMOs0dDuE8c1O137CVnojVnyYlDijhZykLhYs3A0gw",
+    "expire_date": "2026-11-24T16:02:03.001Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "tkddu5m1e47jnx5u99hwb44lypywh021",
+  "fields": {
+    "session_data": ".eJw1y0EKgCAQRuGrDP86wqBV92jliIhYGOSAo6vo7tWixdt88C74M6mGPSkWWMvw_lApvzIGMgPNb4xVe6hZSChKaTVoYu7GbFOgXKLUmmITHb-HwXAO9wMe0h_K:1xMZOP:ahvt37Ap_UinTFpOQsMZOr9cDyr2Nc1KxbVWhQUtGEY",
+    "expire_date": "2026-11-12T23:18:45.099Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "vl1mzqm7tlvlvcipnnrj5o49bov5scjf",
+  "fields": {
+    "session_data": ".eJydj01vgjAAQP9Lz2KgVKDe1AWhijBE-VgWUrAgAYFBRdH43-dt953fy0veE_RNWtCKpmlzrXncc8pZD-ZPcDfxVimy84d76zxIQzD_eoK2a1LWvzmomryowQScKKdgXl-ragLaMmVx2pxYPLCuyArWvUWTeCvaViJ9UNXBIxxXG1U_G5efBVfYSA9ddHMXDUdDttSEQIxbZy_U_aZcV-V5WFr9Q__Apdl65eK0iuBBDPYyul9q7YE9dRZCp8pJ6gTL3t81dJEfVVO5RHVjNcKwzYxdnYDXRFIxkiHSoDxFWIMzpH1PgFUOBElc9OnWcD9t879_691nZvq5z_Y8F9wwOmxEOzS9vTzqAVoVB_vIJaU6tnp0dQriJiS5Kz7x18Y64kIukCW0OAvYmLiGHYUwMPIkGWP19g7OKsd66AKSMM1s3cQbrCeaRSQ3Crb96JGTjZj294cxmsoYifj79foFR3CZ5A:1xQnti:hodxxsTEBBkilrX1upLNtMbJ-wnB3YkqkO5_8PCsNns",
+    "expire_date": "2026-11-24T15:36:34.394Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "wq20ui3c63zc1hr37ghyq6po33gayi1h",
+  "fields": {
+    "session_data": ".eJwNytFOgzAUANB_6TMxUAodvM0NxpwaGGwIxpB66RTBtkLZshH-3T2fM6FBQsM6BiBHoatBM80H5E8oCPb4V8Notk_KzA4S-e8TUr0EPtwddfKrEchANdMM-WLsOgOpFngFsubVmffNqeH9PS5qtmfHA9tts1xrMz7tjst8y_Gj3S9dGVS9eo6ydvhce5ciAsdiV7Jy4wunV8vDY4wTa8VUApsS81tIi7PikhY_KcC4cUrx-hKuMyJI-_e9L1tFYZELJ3KTNE4JDoPqLUGzYVGP2Nh2PfsBY2KaLv2Y538IglH2:1xQnYj:hbz2ZE7iVxLCDmYji5yiVwLUWqrJd5HejAjT1-2hS7U",
+    "expire_date": "2026-11-24T15:14:53.243Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "xdgvskp6obqkd80vyzqe058znhx2vmsx",
+  "fields": {
+    "session_data": ".eJxVjMEOwiAQRP-FsyFLWyp49O43kGV3kaqBpLQn47_bJj3obTLvzbxVwHXJYW0yh4nVRVl1-u0i0lPKDviB5V411bLMU9S7og_a9K2yvK6H-3eQseVtTdhFSA5TMr4DJw7N6Nk6ckYiQOx9fwbashgEskxpgBHYOEmWaLDq8wX8HDh_:1xYAxV:PKRlLODeE2ZfV65U1a4fpB7-c0dxEe5xvzTj2U3famA",
+    "expire_date": "2026-12-14T23:38:57.857Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "xehqa6gwpsk723lwkt7x1w68nd2k2ntb",
+  "fields": {
+    "session_data": ".eJxVjEsOwiAUAO_C2hCkfUBduvcMDe-DVA0kpV0Z725IutDtzGTeao77lue9yTovrC7KqtMvw0hPKV3wI5Z71VTLti6oe6IP2_StsryuR_s3yLHlvh0dDAwEY8I0oTVgEPjsR0MUGdMQwEIQJyIkCcAET95MgxNgQbTq8wXpCThm:1x9MXg:C9LVhP_Rqy1dvSGulc8HiZR7ayZwcY3PBTbrvtXz4qE",
+    "expire_date": "2026-10-07T12:57:44.166Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "znwvl7pvhprw3hxcfbcsw62gg2wbfcua",
+  "fields": {
+    "session_data": ".eJxVjEEOwiAQAP-yZ0OgsAV79N43NAvsStWUpLQn499Nkx70OjOZN0y0b2XaG6_TnGEAhMsvi5SevBwiP2i5V5Xqsq1zVEeiTtvUWDO_bmf7NyjUCgzAjsQK99hh6Nj1zL03TrIRg6xDYjHScdRJUGMwHGxGH6O_ahedDQSfL_s4OD4:1x7Kzh:05k-Nrw0P2LPF6mg6--s9eXX5QJphAezlz62YqnnRC4",
+    "expire_date": "2026-10-01T22:54:17.367Z"
+  }
+},
+{
+  "model": "sites.site",
+  "fields": {
+    "domain": "example.com",
+    "name": "example.com"
+  }
+},
+{
+  "model": "sites.site",
+  "fields": {
+    "domain": "127.0.0.1:8000",
+    "name": "QBYT"
+  }
+},
+{
+  "model": "account.emailaddress",
+  "pk": 1,
+  "fields": {
+    "user": [
+      "dilan"
+    ],
+    "email": "dilanmunoz671@gmail.com",
+    "verified": true,
+    "primary": true
+  }
+},
+{
+  "model": "socialaccount.socialaccount",
+  "pk": 1,
+  "fields": {
+    "user": [
+      "dilan"
+    ],
+    "provider": "google",
+    "uid": "114350217615928663233",
+    "last_login": "2026-09-16T12:26:37.577Z",
+    "date_joined": "2026-09-16T12:26:37.577Z",
+    "extra_data": {
+      "iss": "https://accounts.google.com",
+      "azp": "742602922369-88sgdlr0pfd6jqnpa33vfm4q7is2qtuv.apps.googleusercontent.com",
+      "aud": "742602922369-88sgdlr0pfd6jqnpa33vfm4q7is2qtuv.apps.googleusercontent.com",
+      "sub": "114350217615928663233",
+      "email": "dilanmunoz671@gmail.com",
+      "email_verified": true,
+      "at_hash": "sWSZNmHdsHsOmf0OXgJsng",
+      "name": "Dilan Muñoz",
+      "picture": "https://lh3.googleusercontent.com/a/ACg8ocJRBMKr9eNbmx8rshgdWlv4gMD7RKRsQAaoR7lSAqTUqjiDAqYV=s96-c",
+      "given_name": "Dilan",
+      "family_name": "Muñoz",
+      "iat": 1789561596,
+      "exp": 1789565196
+    }
+  }
+},
+{
+  "model": "web.perfil",
+  "pk": 1,
+  "fields": {
+    "user": [
+      "Fercho17"
+    ],
+    "rol": "docente",
+    "foto_perfil": "perfiles/images_2_lfCDQvT.jpg",
+    "banner": "banners/cute-anime-girl-wallpaper_776894-107219.avif"
+  }
+},
+{
+  "model": "web.perfil",
+  "pk": 2,
+  "fields": {
+    "user": [
+      "Riasgremory17"
+    ],
+    "rol": "estudiante",
+    "foto_perfil": "perfiles/wallpaperflare.com_wallpaper_2.jpg",
+    "banner": "banners/wallpaperflare.com_wallpaper_3.jpg"
+  }
+},
+{
+  "model": "web.perfil",
+  "pk": 4,
+  "fields": {
+    "user": [
+      "ichigo"
+    ],
+    "rol": "docente",
+    "foto_perfil": "perfiles/luffy-de-anime-one-piece_1230x2169_xtrafondos.com.jpg",
+    "banner": "banners/1392158_aaZPqrd.jpg"
+  }
+},
+{
+  "model": "web.perfil",
+  "pk": 5,
+  "fields": {
+    "user": [
+      "dylan18"
+    ],
+    "rol": "estudiante",
+    "foto_perfil": "perfiles/wp15469536-shadow-slave-wallpapers.jpg",
+    "banner": "banners/suicide-squad-kill-the-justice-league_7680x4320_xtrafondos.com.jpg"
+  }
+},
+{
+  "model": "web.perfil",
+  "pk": 6,
+  "fields": {
+    "user": [
+      "dilan1"
+    ],
+    "rol": "docente",
+    "foto_perfil": "",
+    "banner": ""
+  }
+},
+{
+  "model": "web.perfil",
+  "pk": 8,
+  "fields": {
+    "user": [
+      "Jimenitha"
+    ],
+    "rol": "estudiante",
+    "foto_perfil": "",
+    "banner": ""
+  }
+},
+{
+  "model": "web.perfil",
+  "pk": 9,
+  "fields": {
+    "user": [
+      "santiagoencodigo"
+    ],
+    "rol": "docente",
+    "foto_perfil": "",
+    "banner": ""
+  }
+},
+{
+  "model": "web.perfil",
+  "pk": 10,
+  "fields": {
+    "user": [
+      "elsanti"
+    ],
+    "rol": "docente",
+    "foto_perfil": "",
+    "banner": ""
+  }
+},
+{
+  "model": "web.perfil",
+  "pk": 11,
+  "fields": {
+    "user": [
+      "paguanis"
+    ],
+    "rol": "estudiante",
+    "foto_perfil": "",
+    "banner": ""
+  }
+},
+{
+  "model": "web.perfil",
+  "pk": 12,
+  "fields": {
+    "user": [
+      "Carlos"
+    ],
+    "rol": "estudiante",
+    "foto_perfil": "",
+    "banner": ""
+  }
+},
+{
+  "model": "web.perfil",
+  "pk": 13,
+  "fields": {
+    "user": [
+      "jimenaa"
+    ],
+    "rol": "estudiante",
+    "foto_perfil": "",
+    "banner": ""
+  }
+},
+{
+  "model": "web.perfil",
+  "pk": 15,
+  "fields": {
+    "user": [
+      "Pepe17"
+    ],
+    "rol": "estudiante",
+    "foto_perfil": "",
+    "banner": ""
+  }
+},
+{
+  "model": "web.perfil",
+  "pk": 16,
+  "fields": {
+    "user": [
+      "Feradrian17"
+    ],
+    "rol": "estudiante",
+    "foto_perfil": "",
+    "banner": ""
+  }
+},
+{
+  "model": "docente.recursomusical",
+  "pk": 1,
+  "fields": {
+    "titulo": "prueba 3",
+    "descripcion": "video musical",
+    "tipo": "video",
+    "categoria": "ritmo",
+    "archivo": "recursos/Ali_Gatie_-_Its_You_Official_Music_Video.mp4",
+    "url_externa": null,
+    "tags": "",
+    "vistas": 0,
+    "docente": [
+      "ichigo"
+    ],
+    "fecha_creacion": "2026-09-07T15:47:22.310Z"
+  }
+},
+{
+  "model": "docente.recursomusical",
+  "pk": 2,
+  "fields": {
+    "titulo": "el mejor",
+    "descripcion": "",
+    "tipo": "imagen",
+    "categoria": "intervalos",
+    "archivo": "recursos/wallpaperflare.com_wallpaper_2.jpg",
+    "url_externa": null,
+    "tags": "",
+    "vistas": 0,
+    "docente": [
+      "Fercho17"
+    ],
+    "fecha_creacion": "2026-09-08T14:50:27.054Z"
+  }
+},
+{
+  "model": "docente.recursomusical",
+  "pk": 3,
+  "fields": {
+    "titulo": "Partitura",
+    "descripcion": "Partitura basica",
+    "tipo": "partitura",
+    "categoria": "otro",
+    "archivo": "recursos/images.png",
+    "url_externa": null,
+    "tags": "",
+    "vistas": 0,
+    "docente": [
+      "Fercho17"
+    ],
+    "fecha_creacion": "2026-09-22T23:24:52.751Z"
+  }
+},
+{
+  "model": "docente.recursomusical",
+  "pk": 5,
+  "fields": {
+    "titulo": "Ejemplo desde el celular",
+    "descripcion": "A ver",
+    "tipo": "imagen",
+    "categoria": "teoria",
+    "archivo": "recursos/79b5188524a6f79e0fd635fe2fc96823.jpg",
+    "url_externa": null,
+    "tags": "Primerimagen",
+    "vistas": 0,
+    "docente": [
+      "ichigo"
+    ],
+    "fecha_creacion": "2026-10-30T03:10:07.390Z"
+  }
+},
+{
+  "model": "docente.recursomusical",
+  "pk": 6,
+  "fields": {
+    "titulo": "Partitura Unravel",
+    "descripcion": "Para analizar la composicion",
+    "tipo": "partitura",
+    "categoria": "teoria",
+    "archivo": "recursos/Unravel-Sheet-Music-Tokyo-Ghoul-SheetMusic-Free.com.pdf",
+    "url_externa": null,
+    "tags": "",
+    "vistas": 0,
+    "docente": [
+      "Fercho17"
+    ],
+    "fecha_creacion": "2026-11-12T12:36:47.535Z"
+  }
+},
+{
+  "model": "clase.clase",
+  "pk": 1,
+  "fields": {
+    "nombre": "Acordes mayores",
+    "categoria_tema": "melodia",
+    "descripcion": "En esta clase aprenderas sobre el funcionamiento de acordes mayores y toda su estructura fundamental, armaduras, intervalos y como se componen los acordes por tonos y semi tonos",
+    "docente": [
+      "Fercho17"
+    ],
+    "fecha_creacion": "2026-09-02T13:04:18.083Z",
+    "codigo": "3LLWJVFH",
+    "imagen": "clases/Anime_Card.jpg",
+    "nivel_previo": null,
+    "max_estudiantes": 35,
+    "fecha_inicio": "2026-09-02",
+    "fecha_fin": "2026-09-15",
+    "activa": true,
+    "estudiantes": [
+      [
+        "Riasgremory17"
+      ]
+    ]
+  }
+},
+{
+  "model": "clase.clase",
+  "pk": 8,
+  "fields": {
+    "nombre": "piano 1",
+    "categoria_tema": "melodia",
+    "descripcion": "Aprende la posición correcta para tocar el piano",
+    "docente": [
+      "ichigo"
+    ],
+    "fecha_creacion": "2026-09-14T13:12:41.941Z",
+    "codigo": "4QIACF3D",
+    "imagen": "clases/wallhaven-md6djm_2880x1620.png",
+    "nivel_previo": null,
+    "max_estudiantes": 35,
+    "fecha_inicio": "2026-09-14",
+    "fecha_fin": "2026-11-29",
+    "activa": true,
+    "estudiantes": [
+      [
+        "jimenaa"
+      ]
+    ]
+  }
+},
+{
+  "model": "clase.clase",
+  "pk": 11,
+  "fields": {
+    "nombre": "prueba fecha 1",
+    "categoria_tema": "armonia",
+    "descripcion": "esta es una prueba de limite de clase",
+    "docente": [
+      "ichigo"
+    ],
+    "fecha_creacion": "2026-09-15T16:45:06.291Z",
+    "codigo": "1KL3NASD",
+    "imagen": "clases/makima-chainsaw-man-opening_7680x4320_xtrafondos.com.jpg",
+    "nivel_previo": null,
+    "max_estudiantes": 35,
+    "fecha_inicio": "2026-10-29",
+    "fecha_fin": "2026-12-30",
+    "activa": true,
+    "estudiantes": [
+      [
+        "dylan18"
+      ]
+    ]
+  }
+},
+{
+  "model": "clase.clase",
+  "pk": 12,
+  "fields": {
+    "nombre": "Escalas mayores",
+    "categoria_tema": "armonia",
+    "descripcion": "dk0oqmdosnoa",
+    "docente": [
+      "Fercho17"
+    ],
+    "fecha_creacion": "2026-10-29T23:21:24.046Z",
+    "codigo": "2KGU87O6",
+    "imagen": "",
+    "nivel_previo": null,
+    "max_estudiantes": 35,
+    "fecha_inicio": "2026-10-29",
+    "fecha_fin": "2026-11-27",
+    "activa": true,
+    "estudiantes": [
+      [
+        "dylan18"
+      ]
+    ]
+  }
+},
+{
+  "model": "clase.clase",
+  "pk": 13,
+  "fields": {
+    "nombre": "Tocar la flauta",
+    "categoria_tema": "melodia",
+    "descripcion": "Tocaras cada hueco de la flauta",
+    "docente": [
+      "elsanti"
+    ],
+    "fecha_creacion": "2026-11-10T15:54:16.614Z",
+    "codigo": "7D6M3I1X",
+    "imagen": "clases/flauta-instrumento-musical-1024x683.webp",
+    "nivel_previo": null,
+    "max_estudiantes": 35,
+    "fecha_inicio": "2026-11-10",
+    "fecha_fin": "2031-01-31",
+    "activa": true,
+    "estudiantes": []
+  }
+},
+{
+  "model": "clase.clase",
+  "pk": 14,
+  "fields": {
+    "nombre": "Como hacer que tu computadora actúe como tu novia.",
+    "categoria_tema": "ritmo",
+    "descripcion": "Muchas veces, nos sentimos solos. Pero ¿Para qué? pudiendo tener millones de bits decididos a decirte \"te amo.\"",
+    "docente": [
+      "santiagoencodigo"
+    ],
+    "fecha_creacion": "2026-11-10T15:54:33.455Z",
+    "codigo": "8CBW2W8Z",
+    "imagen": "clases/awa.webp",
+    "nivel_previo": null,
+    "max_estudiantes": 10,
+    "fecha_inicio": "2026-11-10",
+    "fecha_fin": "2026-11-16",
+    "activa": true,
+    "estudiantes": []
+  }
+},
+{
+  "model": "clase.clase",
+  "pk": 16,
+  "fields": {
+    "nombre": "Acordes mayores",
+    "categoria_tema": "armonia",
+    "descripcion": "ewqeq",
+    "docente": [
+      "Fercho17"
+    ],
+    "fecha_creacion": "2026-11-12T11:48:49.350Z",
+    "codigo": "8F3CB586",
+    "imagen": "clases/images_0Fj7veK.jpg",
+    "nivel_previo": null,
+    "max_estudiantes": 35,
+    "fecha_inicio": "2026-11-12",
+    "fecha_fin": "2026-11-27",
+    "activa": true,
+    "estudiantes": [
+      [
+        "dylan18"
+      ]
+    ]
+  }
+},
+{
+  "model": "clase.solicitudclase",
+  "pk": 3,
+  "fields": {
+    "clase": 8,
+    "estudiante": [
+      "dylan18"
+    ],
+    "estado": "pendiente",
+    "intentos": 1,
+    "bloqueado": false,
+    "fecha": "2026-09-15T13:56:06.445Z"
+  }
+},
+{
+  "model": "clase.solicitudclase",
+  "pk": 5,
+  "fields": {
+    "clase": 11,
+    "estudiante": [
+      "elsanti"
+    ],
+    "estado": "rechazada",
+    "intentos": 1,
+    "bloqueado": false,
+    "fecha": "2026-11-10T15:52:07.461Z"
+  }
+},
+{
+  "model": "clase.solicitudclase",
+  "pk": 6,
+  "fields": {
+    "clase": 13,
+    "estudiante": [
+      "paguanis"
+    ],
+    "estado": "pendiente",
+    "intentos": 1,
+    "bloqueado": false,
+    "fecha": "2026-11-10T15:58:13.667Z"
+  }
+},
+{
+  "model": "clase.solicitudclase",
+  "pk": 7,
+  "fields": {
+    "clase": 13,
+    "estudiante": [
+      "elsanti"
+    ],
+    "estado": "pendiente",
+    "intentos": 1,
+    "bloqueado": false,
+    "fecha": "2026-11-10T15:59:56.138Z"
+  }
+},
+{
+  "model": "clase.solicitudclase",
+  "pk": 8,
+  "fields": {
+    "clase": 8,
+    "estudiante": [
+      "jimenaa"
+    ],
+    "estado": "aceptada",
+    "intentos": 1,
+    "bloqueado": false,
+    "fecha": "2026-11-10T16:02:02.310Z"
+  }
+},
+{
+  "model": "clase.anuncio",
+  "pk": 5,
+  "fields": {
+    "clase": 11,
+    "texto": "Hola Prueba de despliegue",
+    "fecha": "2026-10-30T01:04:03.801Z"
+  }
+},
+{
+  "model": "clase.anuncio",
+  "pk": 6,
+  "fields": {
+    "clase": 14,
+    "texto": "Iniciamos hoy papachos",
+    "fecha": "2026-11-10T15:55:11.621Z"
+  }
+},
+{
+  "model": "clase.anuncio",
+  "pk": 7,
+  "fields": {
+    "clase": 16,
+    "texto": "Holaaaa",
+    "fecha": "2026-11-12T11:54:42.257Z"
+  }
+},
+{
+  "model": "ejercicios.ejercicio",
+  "pk": 38,
+  "fields": {
+    "tipo": "quiz",
+    "clase": 16,
+    "titulo": "quizz",
+    "activo": true,
+    "descripcion": "sadwdsa",
+    "contenido": null,
+    "video_principal": "",
+    "video_url": null,
+    "imagen_principal": "",
+    "juego_tipo": null,
+    "fecha_creacion": "2026-11-12T11:57:53.513Z",
+    "fecha_limite": "2026-11-20T04:59:00Z",
+    "config_auditivo": null,
+    "recursos": []
+  }
+},
+{
+  "model": "ejercicios.ejercicio",
+  "pk": 39,
+  "fields": {
+    "tipo": "acordes",
+    "clase": 16,
+    "titulo": "Ejercicios de DO",
+    "activo": true,
+    "descripcion": "",
+    "contenido": "[{\"id\": 1794484712187, \"enunciado\": \"Identifica el acorde reproducido\", \"acorde\": \"Do Mayor\", \"semitonos\": [0, 4, 7], \"rootIdx\": 0, \"octava\": 4, \"nomenclatura\": \"latino\", \"opciones\": [{\"texto\": \"Do Mayor\", \"correcta\": true}, {\"texto\": \"Do S\\u00e9ptima Mayor\", \"correcta\": false}, {\"texto\": \"Sol Mayor\", \"correcta\": false}, {\"texto\": \"Fa Mayor\", \"correcta\": false}]}, {\"id\": 1794484729540, \"enunciado\": \"Identifica el acorde reproducido\", \"acorde\": \"Do Menor\", \"semitonos\": [0, 3, 7], \"rootIdx\": 0, \"octava\": 4, \"nomenclatura\": \"latino\", \"opciones\": [{\"texto\": \"Do Menor\", \"correcta\": true}, {\"texto\": \"Do Disminuido\", \"correcta\": false}, {\"texto\": \"Do S\\u00e9ptima Mayor\", \"correcta\": false}, {\"texto\": \"Mi Menor\", \"correcta\": false}]}, {\"id\": 1794484735084, \"enunciado\": \"Identifica el acorde reproducido\", \"acorde\": \"Do Disminuido\", \"semitonos\": [0, 3, 6], \"rootIdx\": 0, \"octava\": 4, \"nomenclatura\": \"latino\", \"opciones\": [{\"texto\": \"Do Disminuido\", \"correcta\": true}, {\"texto\": \"Re Menor\", \"correcta\": false}, {\"texto\": \"Sol Mayor\", \"correcta\": false}, {\"texto\": \"La Menor\", \"correcta\": false}]}, {\"id\": 1794484738669, \"enunciado\": \"Identifica el acorde reproducido\", \"acorde\": \"Do S\\u00e9ptima Mayor\", \"semitonos\": [0, 4, 7, 11], \"rootIdx\": 0, \"octava\": 4, \"nomenclatura\": \"latino\", \"opciones\": [{\"texto\": \"Do S\\u00e9ptima Mayor\", \"correcta\": true}, {\"texto\": \"Do Disminuido\", \"correcta\": false}, {\"texto\": \"Sol Mayor\", \"correcta\": false}, {\"texto\": \"Mi Menor\", \"correcta\": false}]}]",
+    "video_principal": "",
+    "video_url": null,
+    "imagen_principal": "",
+    "juego_tipo": null,
+    "fecha_creacion": "2026-11-12T11:59:11.163Z",
+    "fecha_limite": null,
+    "config_auditivo": null,
+    "recursos": []
+  }
+},
+{
+  "model": "ejercicios.ejercicio",
+  "pk": 40,
+  "fields": {
+    "tipo": "escalas",
+    "clase": 16,
+    "titulo": "Escalas",
+    "activo": true,
+    "descripcion": "qweqw",
+    "contenido": "[{\"id\":1794487407364,\"enunciado\":\"Identifica la escala o modo reproducido\",\"escala\":\"Mayor Natural\",\"formula\":[0,2,4,5,7,9,11,12],\"rootIdx\":0,\"octava\":4,\"direccion\":\"ascendente\",\"nomenclatura\":\"latino\",\"opciones\":[{\"texto\":\"Mayor Natural\",\"correcta\":true},{\"texto\":\"Pentatónica Menor\",\"correcta\":false},{\"texto\":\"Pentatónica Mayor\",\"correcta\":false},{\"texto\":\"Modo Dórico\",\"correcta\":false}]},{\"id\":1794487409748,\"enunciado\":\"Identifica la escala o modo reproducido\",\"escala\":\"Pentatónica Menor\",\"formula\":[0,3,5,7,10,12],\"rootIdx\":0,\"octava\":4,\"direccion\":\"ascendente\",\"nomenclatura\":\"latino\",\"opciones\":[{\"texto\":\"Pentatónica Menor\",\"correcta\":true},{\"texto\":\"Menor Armónica\",\"correcta\":false},{\"texto\":\"Modo Mixolidio\",\"correcta\":false},{\"texto\":\"Mayor Natural\",\"correcta\":false}]}]",
+    "video_principal": "",
+    "video_url": null,
+    "imagen_principal": "",
+    "juego_tipo": null,
+    "fecha_creacion": "2026-11-12T12:43:36.859Z",
+    "fecha_limite": "2026-11-16T14:17:00Z",
+    "config_auditivo": null,
+    "recursos": []
+  }
+},
+{
+  "model": "ejercicios.ejercicio",
+  "pk": 41,
+  "fields": {
+    "tipo": "intervalos",
+    "clase": 16,
+    "titulo": "dqqe",
+    "activo": false,
+    "descripcion": "",
+    "contenido": "[{\"id\": 1794487424052, \"enunciado\": \"Identifica el intervalo auditivo reproducido\", \"intervalo\": \"2da Mayor\", \"semitonos\": 2, \"rootIdx\": 8, \"octava\": 4, \"modo\": \"ascendente\", \"nomenclatura\": \"latino\", \"opciones\": [{\"texto\": \"2da Mayor\", \"correcta\": true}, {\"texto\": \"5ta Justa\", \"correcta\": false}, {\"texto\": \"6ta Menor\", \"correcta\": false}, {\"texto\": \"4ta Justa\", \"correcta\": false}]}, {\"id\": 1794487426248, \"enunciado\": \"Identifica el intervalo auditivo reproducido\", \"intervalo\": \"Un\\u00edsono Justo\", \"semitonos\": 0, \"rootIdx\": 3, \"octava\": 4, \"modo\": \"ascendente\", \"nomenclatura\": \"latino\", \"opciones\": [{\"texto\": \"Un\\u00edsono Justo\", \"correcta\": true}, {\"texto\": \"2da Menor\", \"correcta\": false}, {\"texto\": \"2da Mayor\", \"correcta\": false}, {\"texto\": \"8va Justa\", \"correcta\": false}]}]",
+    "video_principal": "",
+    "video_url": null,
+    "imagen_principal": "",
+    "juego_tipo": null,
+    "fecha_creacion": "2026-11-12T12:43:53.310Z",
+    "fecha_limite": null,
+    "config_auditivo": null,
+    "recursos": []
+  }
+},
+{
+  "model": "ejercicios.pregunta",
+  "pk": 29,
+  "fields": {
+    "ejercicio": 38,
+    "enunciado": "dqwopdw",
+    "imagen": ""
+  }
+},
+{
+  "model": "ejercicios.pregunta",
+  "pk": 30,
+  "fields": {
+    "ejercicio": 41,
+    "enunciado": "Identifica el intervalo auditivo reproducido",
+    "imagen": ""
+  }
+},
+{
+  "model": "ejercicios.opcion",
+  "pk": 92,
+  "fields": {
+    "pregunta": 29,
+    "texto_opcion": "aaa",
+    "es_correcta": true
+  }
+},
+{
+  "model": "ejercicios.opcion",
+  "pk": 93,
+  "fields": {
+    "pregunta": 29,
+    "texto_opcion": "ssss",
+    "es_correcta": false
+  }
+},
+{
+  "model": "ejercicios.opcion",
+  "pk": 94,
+  "fields": {
+    "pregunta": 30,
+    "texto_opcion": "2da Mayor",
+    "es_correcta": true
+  }
+},
+{
+  "model": "ejercicios.opcion",
+  "pk": 95,
+  "fields": {
+    "pregunta": 30,
+    "texto_opcion": "8va Justa",
+    "es_correcta": false
+  }
+},
+{
+  "model": "ejercicios.intentoejercicio",
+  "pk": 26,
+  "fields": {
+    "estudiante": [
+      "dylan18"
+    ],
+    "ejercicio": 41,
+    "fecha_envio": "2026-11-12T14:20:14.821Z",
+    "calificacion": "3.5",
+    "retroalimentacion": "",
+    "aprobado": true
+  }
+},
+{
+  "model": "ejercicios.respuestaestudiante",
+  "pk": 42,
+  "fields": {
+    "intento": 26,
+    "pregunta": 30,
+    "opcion_seleccionada": 94
+  }
+},
+{
+  "model": "ejercicios.respuestaestudiante",
+  "pk": 43,
+  "fields": {
+    "intento": 26,
+    "pregunta": 30,
+    "opcion_seleccionada": 95
+  }
+},
+{
+  "model": "ejercicios.practicalibre",
+  "pk": 1,
+  "fields": {
+    "estudiante": [
+      "dylan18"
+    ],
+    "tipo_practica": "intervalos",
+    "dificultad": "dificil",
+    "instrumento": "sine",
+    "aciertos": 2,
+    "total_preguntas": 5,
+    "detalle_respuestas": [
+      {
+        "pregunta": 1,
+        "respuesta": "2ª Mayor",
+        "correcta": "3ª Mayor",
+        "acerto": false
+      },
+      {
+        "pregunta": 2,
+        "respuesta": "6ª Mayor",
+        "correcta": "6ª Mayor",
+        "acerto": true
+      },
+      {
+        "pregunta": 3,
+        "respuesta": "7ª Mayor",
+        "correcta": "7ª Mayor",
+        "acerto": true
+      },
+      {
+        "pregunta": 4,
+        "respuesta": "3ª Menor",
+        "correcta": "Tritono",
+        "acerto": false
+      },
+      {
+        "pregunta": 5,
+        "respuesta": "3ª Menor",
+        "correcta": "5ª Justa",
+        "acerto": false
+      }
+    ],
+    "fecha": "2026-09-17T16:16:54.700Z",
+    "subtipo": "basico"
+  }
+},
+{
+  "model": "ejercicios.practicalibre",
+  "pk": 2,
+  "fields": {
+    "estudiante": [
+      "dylan18"
+    ],
+    "tipo_practica": "melodia",
+    "dificultad": "facil",
+    "instrumento": "piano",
+    "aciertos": 2,
+    "total_preguntas": 5,
+    "detalle_respuestas": [
+      {
+        "pregunta": 1,
+        "respuesta": "Do-Mi-Sol",
+        "correcta": "Sol-Mi-Do",
+        "acerto": false
+      },
+      {
+        "pregunta": 2,
+        "respuesta": "Sol-Mi-Do",
+        "correcta": "Sol-Mi-Do",
+        "acerto": true
+      },
+      {
+        "pregunta": 3,
+        "respuesta": "Do-Mi-Sol",
+        "correcta": "Mi-Fa-Sol",
+        "acerto": false
+      },
+      {
+        "pregunta": 4,
+        "respuesta": "Mi-Fa-Sol",
+        "correcta": "Mi-Fa-Sol",
+        "acerto": true
+      },
+      {
+        "pregunta": 5,
+        "respuesta": "Do-Mi-Sol",
+        "correcta": "Sol-Mi-Do",
+        "acerto": false
+      }
+    ],
+    "fecha": "2026-09-17T16:22:56.587Z",
+    "subtipo": "basico"
+  }
+},
+{
+  "model": "ejercicios.practicalibre",
+  "pk": 3,
+  "fields": {
+    "estudiante": [
+      "dylan18"
+    ],
+    "tipo_practica": "acordes",
+    "dificultad": "medio",
+    "instrumento": "piano",
+    "aciertos": 2,
+    "total_preguntas": 5,
+    "detalle_respuestas": [
+      {
+        "pregunta": 1,
+        "respuesta": "Disminuido",
+        "correcta": "Mayor",
+        "acerto": false
+      },
+      {
+        "pregunta": 2,
+        "respuesta": "Aumentado",
+        "correcta": "Aumentado",
+        "acerto": true
+      },
+      {
+        "pregunta": 3,
+        "respuesta": "Disminuido",
+        "correcta": "Mayor",
+        "acerto": false
+      },
+      {
+        "pregunta": 4,
+        "respuesta": "Aumentado",
+        "correcta": "Aumentado",
+        "acerto": true
+      },
+      {
+        "pregunta": 5,
+        "respuesta": "Mayor",
+        "correcta": "Aumentado",
+        "acerto": false
+      }
+    ],
+    "fecha": "2026-09-17T21:22:24.508Z",
+    "subtipo": "basico"
+  }
+},
+{
+  "model": "ejercicios.practicalibre",
+  "pk": 4,
+  "fields": {
+    "estudiante": [
+      "dylan18"
+    ],
+    "tipo_practica": "ritmo",
+    "dificultad": "facil",
+    "instrumento": "piano",
+    "aciertos": 3,
+    "total_preguntas": 5,
+    "detalle_respuestas": [
+      {
+        "pregunta": 1,
+        "respuesta": "Negras",
+        "correcta": "Corcheas",
+        "acerto": false
+      },
+      {
+        "pregunta": 2,
+        "respuesta": "Negras",
+        "correcta": "Negras",
+        "acerto": true
+      },
+      {
+        "pregunta": 3,
+        "respuesta": "Blancas",
+        "correcta": "Negras",
+        "acerto": false
+      },
+      {
+        "pregunta": 4,
+        "respuesta": "Negras",
+        "correcta": "Negras",
+        "acerto": true
+      },
+      {
+        "pregunta": 5,
+        "respuesta": "Negras",
+        "correcta": "Negras",
+        "acerto": true
+      }
+    ],
+    "fecha": "2026-09-17T21:37:52.102Z",
+    "subtipo": "basico"
+  }
+},
+{
+  "model": "ejercicios.practicalibre",
+  "pk": 5,
+  "fields": {
+    "estudiante": [
+      "dylan18"
+    ],
+    "tipo_practica": "ritmo",
+    "dificultad": "dificil",
+    "instrumento": "piano",
+    "aciertos": 4,
+    "total_preguntas": 5,
+    "detalle_respuestas": [
+      {
+        "pregunta": 1,
+        "respuesta": "7/8",
+        "correcta": "7/8",
+        "acerto": true
+      },
+      {
+        "pregunta": 2,
+        "respuesta": "Ritmo africano",
+        "correcta": "Ritmo africano",
+        "acerto": true
+      },
+      {
+        "pregunta": 3,
+        "respuesta": "Síncopa compleja",
+        "correcta": "Síncopa compleja",
+        "acerto": true
+      },
+      {
+        "pregunta": 4,
+        "respuesta": "Tresillo",
+        "correcta": "7/8",
+        "acerto": false
+      },
+      {
+        "pregunta": 5,
+        "respuesta": "7/8",
+        "correcta": "7/8",
+        "acerto": true
+      }
+    ],
+    "fecha": "2026-09-17T21:40:05.594Z",
+    "subtipo": "basico"
+  }
+},
+{
+  "model": "ejercicios.practicalibre",
+  "pk": 6,
+  "fields": {
+    "estudiante": [
+      "dylan18"
+    ],
+    "tipo_practica": "intervalos",
+    "dificultad": "medio",
+    "instrumento": "piano",
+    "aciertos": 2,
+    "total_preguntas": 5,
+    "detalle_respuestas": [
+      {
+        "pregunta": 1,
+        "respuesta": "2ª Menor",
+        "correcta": "2ª Menor",
+        "acerto": true
+      },
+      {
+        "pregunta": 2,
+        "respuesta": "3ª Mayor",
+        "correcta": "3ª Mayor",
+        "acerto": true
+      },
+      {
+        "pregunta": 3,
+        "respuesta": "2ª Mayor",
+        "correcta": "4ª Justa",
+        "acerto": false
+      },
+      {
+        "pregunta": 4,
+        "respuesta": "3ª Mayor",
+        "correcta": "3ª Menor",
+        "acerto": false
+      },
+      {
+        "pregunta": 5,
+        "respuesta": "2ª Menor",
+        "correcta": "2ª Mayor",
+        "acerto": false
+      }
+    ],
+    "fecha": "2026-10-30T00:36:39.160Z",
+    "subtipo": "basico"
+  }
+},
+{
+  "model": "ejercicios.practicalibre",
+  "pk": 7,
+  "fields": {
+    "estudiante": [
+      "jimenaa"
+    ],
+    "tipo_practica": "acordes",
+    "dificultad": "facil",
+    "instrumento": "guitarra",
+    "aciertos": 3,
+    "total_preguntas": 5,
+    "detalle_respuestas": [
+      {
+        "pregunta": 1,
+        "respuesta": "Mayor",
+        "correcta": "Menor",
+        "acerto": false
+      },
+      {
+        "pregunta": 2,
+        "respuesta": "Mayor",
+        "correcta": "Mayor",
+        "acerto": true
+      },
+      {
+        "pregunta": 3,
+        "respuesta": "Menor",
+        "correcta": "Mayor",
+        "acerto": false
+      },
+      {
+        "pregunta": 4,
+        "respuesta": "Menor",
+        "correcta": "Menor",
+        "acerto": true
+      },
+      {
+        "pregunta": 5,
+        "respuesta": "Menor",
+        "correcta": "Menor",
+        "acerto": true
+      }
+    ],
+    "fecha": "2026-11-10T16:03:28.731Z",
+    "subtipo": "basico"
+  }
+},
+{
+  "model": "ejercicios.practicalibre",
+  "pk": 8,
+  "fields": {
+    "estudiante": [
+      "dylan18"
+    ],
+    "tipo_practica": "intervalos",
+    "dificultad": "medio",
+    "instrumento": "piano",
+    "aciertos": 2,
+    "total_preguntas": 20,
+    "detalle_respuestas": [
+      {
+        "pregunta": 1,
+        "respuesta": "2ª Mayor",
+        "correcta": "8ª Justa",
+        "acerto": false
+      },
+      {
+        "pregunta": 2,
+        "respuesta": "2ª Menor",
+        "correcta": "2ª Menor",
+        "acerto": true
+      },
+      {
+        "pregunta": 3,
+        "respuesta": "3ª Menor",
+        "correcta": "5ª Justa",
+        "acerto": false
+      },
+      {
+        "pregunta": 4,
+        "respuesta": "8ª Justa",
+        "correcta": "3ª Mayor",
+        "acerto": false
+      },
+      {
+        "pregunta": 5,
+        "respuesta": "2ª Menor",
+        "correcta": "4ª Justa",
+        "acerto": false
+      },
+      {
+        "pregunta": 6,
+        "respuesta": "5ª Justa",
+        "correcta": "8ª Justa",
+        "acerto": false
+      },
+      {
+        "pregunta": 7,
+        "respuesta": "3ª Mayor",
+        "correcta": "8ª Justa",
+        "acerto": false
+      },
+      {
+        "pregunta": 8,
+        "respuesta": "2ª Mayor",
+        "correcta": "2ª Menor",
+        "acerto": false
+      },
+      {
+        "pregunta": 9,
+        "respuesta": "3ª Mayor",
+        "correcta": "2ª Mayor",
+        "acerto": false
+      },
+      {
+        "pregunta": 10,
+        "respuesta": "2ª Mayor",
+        "correcta": "4ª Justa",
+        "acerto": false
+      },
+      {
+        "pregunta": 11,
+        "respuesta": "2ª Menor",
+        "correcta": "3ª Menor",
+        "acerto": false
+      },
+      {
+        "pregunta": 12,
+        "respuesta": "6ª Mayor",
+        "correcta": "6ª Mayor",
+        "acerto": true
+      },
+      {
+        "pregunta": 13,
+        "respuesta": "5ª Justa",
+        "correcta": "2ª Mayor",
+        "acerto": false
+      },
+      {
+        "pregunta": 14,
+        "respuesta": "2ª Menor",
+        "correcta": "2ª Mayor",
+        "acerto": false
+      },
+      {
+        "pregunta": 15,
+        "respuesta": "8ª Justa",
+        "correcta": "3ª Menor",
+        "acerto": false
+      },
+      {
+        "pregunta": 16,
+        "respuesta": "4ª Justa",
+        "correcta": "5ª Justa",
+        "acerto": false
+      },
+      {
+        "pregunta": 17,
+        "respuesta": "5ª Justa",
+        "correcta": "2ª Menor",
+        "acerto": false
+      },
+      {
+        "pregunta": 18,
+        "respuesta": "4ª Justa",
+        "correcta": "5ª Justa",
+        "acerto": false
+      },
+      {
+        "pregunta": 19,
+        "respuesta": "4ª Justa",
+        "correcta": "3ª Menor",
+        "acerto": false
+      },
+      {
+        "pregunta": 20,
+        "respuesta": "2ª Menor",
+        "correcta": "5ª Justa",
+        "acerto": false
+      }
+    ],
+    "fecha": "2026-11-12T15:15:56.226Z",
+    "subtipo": "basico"
+  }
+},
+{
+  "model": "notificaciones.notificacion",
+  "pk": 1,
+  "fields": {
+    "usuario": [
+      "ichigo"
+    ],
+    "tipo": "solicitud",
+    "titulo": "Nueva solicitud de ingreso",
+    "mensaje": "dylan muñoz solicita unirse a Fitnes1",
+    "url_destino": "/docente/clase/2/",
+    "leida": true,
+    "fecha_creacion": "2026-09-02T13:39:54.916Z"
+  }
+},
+{
+  "model": "notificaciones.notificacion",
+  "pk": 5,
+  "fields": {
+    "usuario": [
+      "Riasgremory17"
+    ],
+    "tipo": "anuncio",
+    "titulo": "Nuevo ejercicio en Acordes mayores",
+    "mensaje": "El docente publicó un nuevo ejercicio: \"Armadura de acordes mayores\"",
+    "url_destino": "/estudiante/clase/1/",
+    "leida": true,
+    "fecha_creacion": "2026-09-04T15:52:19.755Z"
+  }
+},
+{
+  "model": "notificaciones.notificacion",
+  "pk": 6,
+  "fields": {
+    "usuario": [
+      "Riasgremory17"
+    ],
+    "tipo": "anuncio",
+    "titulo": "Nuevo ejercicio en Acordes mayores",
+    "mensaje": "El docente publicó un nuevo ejercicio: \"Armadura de acordes mayores\"",
+    "url_destino": "/estudiante/clase/1/",
+    "leida": true,
+    "fecha_creacion": "2026-09-04T15:53:20.163Z"
+  }
+},
+{
+  "model": "notificaciones.notificacion",
+  "pk": 7,
+  "fields": {
+    "usuario": [
+      "Riasgremory17"
+    ],
+    "tipo": "anuncio",
+    "titulo": "Nuevo ejercicio en Acordes mayores",
+    "mensaje": "El docente publicó un nuevo ejercicio: \"Armadura de acordes mayores\"",
+    "url_destino": "/estudiante/clase/1/",
+    "leida": true,
+    "fecha_creacion": "2026-09-04T15:58:08.768Z"
+  }
+},
+{
+  "model": "notificaciones.notificacion",
+  "pk": 11,
+  "fields": {
+    "usuario": [
+      "Riasgremory17"
+    ],
+    "tipo": "anuncio",
+    "titulo": "Nuevo ejercicio en Acordes mayores",
+    "mensaje": "El docente publicó un nuevo ejercicio: \"ewq\"",
+    "url_destino": "/estudiante/clase/1/",
+    "leida": true,
+    "fecha_creacion": "2026-09-08T01:37:13.710Z"
+  }
+},
+{
+  "model": "notificaciones.notificacion",
+  "pk": 18,
+  "fields": {
+    "usuario": [
+      "ichigo"
+    ],
+    "tipo": "sistema",
+    "titulo": "Nuevo mensaje",
+    "mensaje": "dylan muñoz te envió un mensaje",
+    "url_destino": "/mensajeria/conversacion/1/",
+    "leida": true,
+    "fecha_creacion": "2026-09-14T12:54:11.454Z"
+  }
+},
+{
+  "model": "notificaciones.notificacion",
+  "pk": 24,
+  "fields": {
+    "usuario": [
+      "dylan18"
+    ],
+    "tipo": "aceptacion",
+    "titulo": "Solicitud aceptada",
+    "mensaje": "Fuiste aceptado en la clase Fitnes1",
+    "url_destino": "/estudiante/clase/2/",
+    "leida": true,
+    "fecha_creacion": "2026-09-15T13:56:33.463Z"
+  }
+},
+{
+  "model": "notificaciones.notificacion",
+  "pk": 25,
+  "fields": {
+    "usuario": [
+      "dylan18"
+    ],
+    "tipo": "aceptacion",
+    "titulo": "Solicitud aceptada",
+    "mensaje": "Fuiste aceptado en la clase piano 1",
+    "url_destino": "/estudiante/clase/8/",
+    "leida": true,
+    "fecha_creacion": "2026-09-15T13:56:40.315Z"
+  }
+},
+{
+  "model": "notificaciones.notificacion",
+  "pk": 26,
+  "fields": {
+    "usuario": [
+      "ichigo"
+    ],
+    "tipo": "sistema",
+    "titulo": "Nuevo mensaje",
+    "mensaje": "dylan muñoz te envió un mensaje",
+    "url_destino": "/mensajeria/conversacion/4/",
+    "leida": true,
+    "fecha_creacion": "2026-09-15T14:19:13.235Z"
+  }
+},
+{
+  "model": "notificaciones.notificacion",
+  "pk": 27,
+  "fields": {
+    "usuario": [
+      "Riasgremory17"
+    ],
+    "tipo": "sistema",
+    "titulo": "Nuevo mensaje en Acordes mayores",
+    "mensaje": "Adrian Delgado: si funciona ?",
+    "url_destino": "/mensajeria/conversacion/5/",
+    "leida": true,
+    "fecha_creacion": "2026-09-15T14:53:45.569Z"
+  }
+},
+{
+  "model": "notificaciones.notificacion",
+  "pk": 28,
+  "fields": {
+    "usuario": [
+      "dylan18"
+    ],
+    "tipo": "sistema",
+    "titulo": "Nuevo mensaje en Acordes mayores",
+    "mensaje": "Adrian Delgado: si funciona ?",
+    "url_destino": "/mensajeria/conversacion/5/",
+    "leida": true,
+    "fecha_creacion": "2026-09-15T14:53:45.571Z"
+  }
+},
+{
+  "model": "notificaciones.notificacion",
+  "pk": 29,
+  "fields": {
+    "usuario": [
+      "dylan18"
+    ],
+    "tipo": "calificacion",
+    "titulo": "Ejercicio calificado",
+    "mensaje": "Tu ejercicio \"prueba 3\" fue calificado con 5/5.0",
+    "url_destino": "/estudiante/clase/2/",
+    "leida": true,
+    "fecha_creacion": "2026-09-15T15:47:22.142Z"
+  }
+},
+{
+  "model": "notificaciones.notificacion",
+  "pk": 30,
+  "fields": {
+    "usuario": [
+      "dylan18"
+    ],
+    "tipo": "calificacion",
+    "titulo": "Ejercicio calificado",
+    "mensaje": "Tu ejercicio \"prueba 2\" fue calificado con 5/5.0",
+    "url_destino": "/estudiante/clase/2/",
+    "leida": true,
+    "fecha_creacion": "2026-09-15T15:47:35.876Z"
+  }
+},
+{
+  "model": "notificaciones.notificacion",
+  "pk": 31,
+  "fields": {
+    "usuario": [
+      "dylan18"
+    ],
+    "tipo": "calificacion",
+    "titulo": "Ejercicio calificado",
+    "mensaje": "Tu ejercicio \"prueba\" fue calificado con 5/5.0",
+    "url_destino": "/estudiante/clase/2/",
+    "leida": true,
+    "fecha_creacion": "2026-09-15T15:47:53.776Z"
+  }
+},
+{
+  "model": "notificaciones.notificacion",
+  "pk": 32,
+  "fields": {
+    "usuario": [
+      "dylan18"
+    ],
+    "tipo": "calificacion",
+    "titulo": "Ejercicio calificado",
+    "mensaje": "Tu ejercicio \"prueba 4\" fue calificado con 5/5.0",
+    "url_destino": "/estudiante/clase/2/",
+    "leida": true,
+    "fecha_creacion": "2026-09-15T15:49:41.447Z"
+  }
+},
+{
+  "model": "notificaciones.notificacion",
+  "pk": 33,
+  "fields": {
+    "usuario": [
+      "dylan18"
+    ],
+    "tipo": "sistema",
+    "titulo": "???? ¡Nuevo certificado!",
+    "mensaje": "Has recibido un certificado por completar la clase \"Fitnes1\".",
+    "url_destino": "/certificados/",
+    "leida": true,
+    "fecha_creacion": "2026-09-15T15:49:57.238Z"
+  }
+},
+{
+  "model": "notificaciones.notificacion",
+  "pk": 34,
+  "fields": {
+    "usuario": [
+      "dylan18"
+    ],
+    "tipo": "anuncio",
+    "titulo": "Nuevo ejercicio en Fitnes1",
+    "mensaje": "El docente publicó un nuevo ejercicio: \"prueba 1\"",
+    "url_destino": "/estudiante/clase/2/",
+    "leida": true,
+    "fecha_creacion": "2026-09-17T14:37:58.081Z"
+  }
+},
+{
+  "model": "notificaciones.notificacion",
+  "pk": 35,
+  "fields": {
+    "usuario": [
+      "dylan18"
+    ],
+    "tipo": "anuncio",
+    "titulo": "Nuevo ejercicio en Fitnes1",
+    "mensaje": "El docente publicó un nuevo ejercicio: \"prueba 2\"",
+    "url_destino": "/estudiante/clase/2/",
+    "leida": true,
+    "fecha_creacion": "2026-09-17T15:13:39.432Z"
+  }
+},
+{
+  "model": "notificaciones.notificacion",
+  "pk": 36,
+  "fields": {
+    "usuario": [
+      "dylan18"
+    ],
+    "tipo": "anuncio",
+    "titulo": "Nuevo ejercicio en Fitnes1",
+    "mensaje": "El docente publicó un nuevo ejercicio: \"prueba 3\"",
+    "url_destino": "/estudiante/clase/2/",
+    "leida": true,
+    "fecha_creacion": "2026-09-17T21:31:41.529Z"
+  }
+},
+{
+  "model": "notificaciones.notificacion",
+  "pk": 37,
+  "fields": {
+    "usuario": [
+      "dylan18"
+    ],
+    "tipo": "anuncio",
+    "titulo": "Nuevo ejercicio en Fitnes1",
+    "mensaje": "El docente publicó un nuevo ejercicio: \"prueba\"",
+    "url_destino": "/estudiante/clase/2/",
+    "leida": true,
+    "fecha_creacion": "2026-09-17T22:20:55.125Z"
+  }
+},
+{
+  "model": "notificaciones.notificacion",
+  "pk": 38,
+  "fields": {
+    "usuario": [
+      "dylan18"
+    ],
+    "tipo": "anuncio",
+    "titulo": "Nuevo ejercicio en Fitnes1",
+    "mensaje": "El docente publicó un nuevo ejercicio: \"prueba\"",
+    "url_destino": "/estudiante/clase/2/",
+    "leida": true,
+    "fecha_creacion": "2026-09-17T22:46:17.363Z"
+  }
+},
+{
+  "model": "notificaciones.notificacion",
+  "pk": 39,
+  "fields": {
+    "usuario": [
+      "dylan18"
+    ],
+    "tipo": "anuncio",
+    "titulo": "Nuevo ejercicio en Fitnes1",
+    "mensaje": "El docente publicó un nuevo ejercicio: \"prueba\"",
+    "url_destino": "/estudiante/clase/2/",
+    "leida": true,
+    "fecha_creacion": "2026-09-17T22:54:09.164Z"
+  }
+},
+{
+  "model": "notificaciones.notificacion",
+  "pk": 40,
+  "fields": {
+    "usuario": [
+      "Riasgremory17"
+    ],
+    "tipo": "anuncio",
+    "titulo": "Nuevo ejercicio en Intervalos",
+    "mensaje": "El docente publicó un nuevo ejercicio: \"Diferencia de tono y semitono\"",
+    "url_destino": "/estudiante/clase/3/",
+    "leida": true,
+    "fecha_creacion": "2026-09-22T23:32:38.571Z"
+  }
+},
+{
+  "model": "notificaciones.notificacion",
+  "pk": 41,
+  "fields": {
+    "usuario": [
+      "Riasgremory17"
+    ],
+    "tipo": "anuncio",
+    "titulo": "Nuevo ejercicio en Intervalos",
+    "mensaje": "El docente publicó un nuevo ejercicio: \"Diferencia de tono y semitono\"",
+    "url_destino": "/estudiante/clase/3/",
+    "leida": true,
+    "fecha_creacion": "2026-09-22T23:36:35.411Z"
+  }
+},
+{
+  "model": "notificaciones.notificacion",
+  "pk": 42,
+  "fields": {
+    "usuario": [
+      "Riasgremory17"
+    ],
+    "tipo": "calificacion",
+    "titulo": "Ejercicio calificado",
+    "mensaje": "Tu ejercicio \"Reconocimiento de segundas y terceras \" fue calificado con 3/5.0",
+    "url_destino": "/estudiante/clase/3/",
+    "leida": true,
+    "fecha_creacion": "2026-09-23T02:32:27.936Z"
+  }
+},
+{
+  "model": "notificaciones.notificacion",
+  "pk": 43,
+  "fields": {
+    "usuario": [
+      "Fercho17"
+    ],
+    "tipo": "sistema",
+    "titulo": "Nuevo mensaje",
+    "mensaje": "dylan muñoz te envió un mensaje",
+    "url_destino": "/mensajeria/conversacion/10/",
+    "leida": false,
+    "fecha_creacion": "2026-10-29T23:24:24.466Z"
+  }
+},
+{
+  "model": "notificaciones.notificacion",
+  "pk": 44,
+  "fields": {
+    "usuario": [
+      "dylan18"
+    ],
+    "tipo": "sistema",
+    "titulo": "Nuevo mensaje",
+    "mensaje": "Adrian Delgado te envió un mensaje",
+    "url_destino": "/mensajeria/conversacion/10/",
+    "leida": true,
+    "fecha_creacion": "2026-10-29T23:25:00.475Z"
+  }
+},
+{
+  "model": "notificaciones.notificacion",
+  "pk": 45,
+  "fields": {
+    "usuario": [
+      "Fercho17"
+    ],
+    "tipo": "sistema",
+    "titulo": "Nuevo mensaje en Escalas mayores",
+    "mensaje": "dylan muñoz: helllo",
+    "url_destino": "/mensajeria/conversacion/11/",
+    "leida": false,
+    "fecha_creacion": "2026-10-30T00:01:48.012Z"
+  }
+},
+{
+  "model": "notificaciones.notificacion",
+  "pk": 46,
+  "fields": {
+    "usuario": [
+      "Fercho17"
+    ],
+    "tipo": "sistema",
+    "titulo": "Nuevo mensaje",
+    "mensaje": "dylan muñoz te envió un mensaje",
+    "url_destino": "/mensajeria/conversacion/10/",
+    "leida": false,
+    "fecha_creacion": "2026-10-30T00:02:08.116Z"
+  }
+},
+{
+  "model": "notificaciones.notificacion",
+  "pk": 47,
+  "fields": {
+    "usuario": [
+      "Fercho17"
+    ],
+    "tipo": "sistema",
+    "titulo": "Nuevo mensaje",
+    "mensaje": "dylan muñoz te envió un mensaje",
+    "url_destino": "/mensajeria/conversacion/10/",
+    "leida": false,
+    "fecha_creacion": "2026-10-30T00:10:36.927Z"
+  }
+},
+{
+  "model": "notificaciones.notificacion",
+  "pk": 48,
+  "fields": {
+    "usuario": [
+      "jimenaa"
+    ],
+    "tipo": "aceptacion",
+    "titulo": "Solicitud aceptada",
+    "mensaje": "Fuiste aceptado en la clase piano 1",
+    "url_destino": "/estudiante/clase/8/",
+    "leida": false,
+    "fecha_creacion": "2026-11-10T16:11:56.418Z"
+  }
+},
+{
+  "model": "notificaciones.notificacion",
+  "pk": 49,
+  "fields": {
+    "usuario": [
+      "elsanti"
+    ],
+    "tipo": "aceptacion",
+    "titulo": "Solicitud aceptada",
+    "mensaje": "Fuiste aceptado en la clase prueba fecha 1",
+    "url_destino": "/estudiante/clase/11/",
+    "leida": false,
+    "fecha_creacion": "2026-11-10T16:12:12.069Z"
+  }
+},
+{
+  "model": "notificaciones.notificacion",
+  "pk": 50,
+  "fields": {
+    "usuario": [
+      "dylan18"
+    ],
+    "tipo": "sistema",
+    "titulo": "Nuevo mensaje",
+    "mensaje": "Adrian Delgado te envió un mensaje",
+    "url_destino": "/mensajeria/conversacion/10/",
+    "leida": true,
+    "fecha_creacion": "2026-11-12T12:31:59.030Z"
+  }
+},
+{
+  "model": "notificaciones.notificacion",
+  "pk": 51,
+  "fields": {
+    "usuario": [
+      "Fercho17"
+    ],
+    "tipo": "sistema",
+    "titulo": "Nuevo mensaje",
+    "mensaje": "dylan muñoz te envió un mensaje",
+    "url_destino": "/mensajeria/conversacion/10/",
+    "leida": false,
+    "fecha_creacion": "2026-11-12T12:47:57.238Z"
+  }
+},
+{
+  "model": "notificaciones.notificacion",
+  "pk": 52,
+  "fields": {
+    "usuario": [
+      "dylan18"
+    ],
+    "tipo": "calificacion",
+    "titulo": "Ejercicio calificado",
+    "mensaje": "Tu ejercicio \"dqqe\" fue calificado con 5/5.0",
+    "url_destino": "/estudiante/clase/16/",
+    "leida": true,
+    "fecha_creacion": "2026-11-12T14:21:13.710Z"
+  }
+},
+{
+  "model": "notificaciones.notificacion",
+  "pk": 53,
+  "fields": {
+    "usuario": [
+      "dylan18"
+    ],
+    "tipo": "calificacion",
+    "titulo": "Ejercicio calificado",
+    "mensaje": "Tu ejercicio \"dqqe\" fue calificado con 3.5/5.0",
+    "url_destino": "/estudiante/clase/16/",
+    "leida": true,
+    "fecha_creacion": "2026-11-12T14:22:07.300Z"
+  }
+},
+{
+  "model": "notificaciones.notificacion",
+  "pk": 54,
+  "fields": {
+    "usuario": [
+      "dylan18"
+    ],
+    "tipo": "calificacion",
+    "titulo": "Ejercicio calificado",
+    "mensaje": "Tu ejercicio \"dqqe\" fue calificado con 3.5/5.0",
+    "url_destino": "/estudiante/clase/16/",
+    "leida": false,
+    "fecha_creacion": "2026-11-12T15:25:23.881Z"
+  }
+},
+{
+  "model": "notificaciones.notificacion",
+  "pk": 55,
+  "fields": {
+    "usuario": [
+      "dylan18"
+    ],
+    "tipo": "calificacion",
+    "titulo": "Ejercicio calificado",
+    "mensaje": "Tu ejercicio \"dqqe\" fue calificado con 3.5/5.0",
+    "url_destino": "/estudiante/clase/16/",
+    "leida": false,
+    "fecha_creacion": "2026-11-12T15:25:42.384Z"
+  }
+},
+{
+  "model": "mensajeria.conversacion",
+  "pk": 3,
+  "fields": {
+    "tipo": "clase",
+    "clase": 8,
+    "fecha_creacion": "2026-09-15T14:13:46.589Z",
+    "ultimo_mensaje": null,
+    "participantes": [
+      [
+        "ichigo"
+      ],
+      [
+        "dylan18"
+      ],
+      [
+        "jimenaa"
+      ]
+    ]
+  }
+},
+{
+  "model": "mensajeria.conversacion",
+  "pk": 4,
+  "fields": {
+    "tipo": "privada",
+    "clase": null,
+    "fecha_creacion": "2026-09-15T14:18:47.995Z",
+    "ultimo_mensaje": "2026-09-15T14:19:13.231Z",
+    "participantes": [
+      [
+        "ichigo"
+      ],
+      [
+        "dylan18"
+      ]
+    ]
+  }
+},
+{
+  "model": "mensajeria.conversacion",
+  "pk": 5,
+  "fields": {
+    "tipo": "clase",
+    "clase": 1,
+    "fecha_creacion": "2026-09-15T14:53:30.906Z",
+    "ultimo_mensaje": "2026-09-15T14:53:45.561Z",
+    "participantes": [
+      [
+        "Fercho17"
+      ],
+      [
+        "Riasgremory17"
+      ]
+    ]
+  }
+},
+{
+  "model": "mensajeria.conversacion",
+  "pk": 8,
+  "fields": {
+    "tipo": "privada",
+    "clase": null,
+    "fecha_creacion": "2026-09-15T21:27:11.357Z",
+    "ultimo_mensaje": null,
+    "participantes": [
+      [
+        "Riasgremory17"
+      ],
+      [
+        "dylan18"
+      ]
+    ]
+  }
+},
+{
+  "model": "mensajeria.conversacion",
+  "pk": 9,
+  "fields": {
+    "tipo": "clase",
+    "clase": 11,
+    "fecha_creacion": "2026-09-15T21:33:59.521Z",
+    "ultimo_mensaje": null,
+    "participantes": [
+      [
+        "ichigo"
+      ],
+      [
+        "dylan18"
+      ]
+    ]
+  }
+},
+{
+  "model": "mensajeria.conversacion",
+  "pk": 10,
+  "fields": {
+    "tipo": "privada",
+    "clase": null,
+    "fecha_creacion": "2026-09-16T00:54:51.153Z",
+    "ultimo_mensaje": "2026-11-12T12:47:57.187Z",
+    "participantes": [
+      [
+        "Fercho17"
+      ],
+      [
+        "dylan18"
+      ]
+    ]
+  }
+},
+{
+  "model": "mensajeria.conversacion",
+  "pk": 11,
+  "fields": {
+    "tipo": "clase",
+    "clase": 12,
+    "fecha_creacion": "2026-10-29T23:24:00.673Z",
+    "ultimo_mensaje": "2026-10-30T00:01:47.929Z",
+    "participantes": [
+      [
+        "Fercho17"
+      ],
+      [
+        "dylan18"
+      ]
+    ]
+  }
+},
+{
+  "model": "mensajeria.conversacion",
+  "pk": 12,
+  "fields": {
+    "tipo": "clase",
+    "clase": 13,
+    "fecha_creacion": "2026-11-10T15:58:46.524Z",
+    "ultimo_mensaje": null,
+    "participantes": [
+      [
+        "elsanti"
+      ]
+    ]
+  }
+},
+{
+  "model": "mensajeria.conversacion",
+  "pk": 13,
+  "fields": {
+    "tipo": "clase",
+    "clase": 16,
+    "fecha_creacion": "2026-11-12T11:53:18.511Z",
+    "ultimo_mensaje": null,
+    "participantes": [
+      [
+        "Fercho17"
+      ],
+      [
+        "dylan18"
+      ]
+    ]
+  }
+},
+{
+  "model": "mensajeria.mensaje",
+  "pk": 3,
+  "fields": {
+    "conversacion": 4,
+    "remitente": [
+      "dylan18"
+    ],
+    "contenido": "hola",
+    "fecha_envio": "2026-09-15T14:19:13.231Z",
+    "leido": true
+  }
+},
+{
+  "model": "mensajeria.mensaje",
+  "pk": 4,
+  "fields": {
+    "conversacion": 5,
+    "remitente": [
+      "Fercho17"
+    ],
+    "contenido": "si funciona ?",
+    "fecha_envio": "2026-09-15T14:53:45.561Z",
+    "leido": false
+  }
+},
+{
+  "model": "mensajeria.mensaje",
+  "pk": 5,
+  "fields": {
+    "conversacion": 10,
+    "remitente": [
+      "dylan18"
+    ],
+    "contenido": "holaaaaaa",
+    "fecha_envio": "2026-10-29T23:24:24.390Z",
+    "leido": true
+  }
+},
+{
+  "model": "mensajeria.mensaje",
+  "pk": 6,
+  "fields": {
+    "conversacion": 10,
+    "remitente": [
+      "Fercho17"
+    ],
+    "contenido": "Callese",
+    "fecha_envio": "2026-10-29T23:25:00.423Z",
+    "leido": true
+  }
+},
+{
+  "model": "mensajeria.mensaje",
+  "pk": 7,
+  "fields": {
+    "conversacion": 11,
+    "remitente": [
+      "dylan18"
+    ],
+    "contenido": "helllo",
+    "fecha_envio": "2026-10-30T00:01:47.929Z",
+    "leido": false
+  }
+},
+{
+  "model": "mensajeria.mensaje",
+  "pk": 8,
+  "fields": {
+    "conversacion": 10,
+    "remitente": [
+      "dylan18"
+    ],
+    "contenido": "dios",
+    "fecha_envio": "2026-10-30T00:02:08.051Z",
+    "leido": true
+  }
+},
+{
+  "model": "mensajeria.mensaje",
+  "pk": 9,
+  "fields": {
+    "conversacion": 10,
+    "remitente": [
+      "dylan18"
+    ],
+    "contenido": "no se arreglaaaaaaa",
+    "fecha_envio": "2026-10-30T00:10:36.870Z",
+    "leido": true
+  }
+},
+{
+  "model": "mensajeria.mensaje",
+  "pk": 10,
+  "fields": {
+    "conversacion": 10,
+    "remitente": [
+      "Fercho17"
+    ],
+    "contenido": "Buenos dias estimado estudiante, el ejercicio numero 3 de escalas mayores esta mal, se le reenviara el ejercicio para que lo vuelva a hacer",
+    "fecha_envio": "2026-11-12T12:31:58.969Z",
+    "leido": true
+  }
+},
+{
+  "model": "mensajeria.mensaje",
+  "pk": 11,
+  "fields": {
+    "conversacion": 10,
+    "remitente": [
+      "dylan18"
+    ],
+    "contenido": "wasaaaaaaa",
+    "fecha_envio": "2026-11-12T12:47:57.187Z",
+    "leido": true
+  }
+}
+]

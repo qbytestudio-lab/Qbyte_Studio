@@ -22,4 +22,6 @@ urlpatterns = [
     path('docente/biblioteca-recursos/eliminar/<int:recurso_id>/', views.eliminar_recurso, name='eliminar_recurso'),
     path('docente/biblioteca-recursos/editar/<int:recurso_id>/', views.editar_recurso, name='editar_recurso'),
     path('docente/biblioteca-recursos/vista/<int:recurso_id>/', views.incrementar_vista_recurso, name='incrementar_vista_recurso'),
+    path('solicitud/<int:solicitud_id>/aceptar/', views.aceptar_solicitud, name='aceptar_solicitud'),
+    path('solicitud/<int:solicitud_id>/rechazar/', views.rechazar_solicitud, name='rechazar_solicitud'),
 ]
