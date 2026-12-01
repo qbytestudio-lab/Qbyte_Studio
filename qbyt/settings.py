@@ -18,7 +18,6 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 
 SECRET_KEY = config('SECRET_KEY')
 DEBUG = config('DEBUG', default=False, cast=bool)
-ALLOWED_HOSTS = ['QbyteStudio.pythonanywhere.com']
 CSRF_TRUSTED_ORIGINS = [
     origin.strip()
     for origin in config(
@@ -27,6 +26,11 @@ CSRF_TRUSTED_ORIGINS = [
     ).split(',')
     if origin.strip()
 ]
+
+ALLOWED_HOSTS = ['127.0.0.1','QbyteStudio.pythonanywhere.com']
+
+
+
 # Application definition
 
 INSTALLED_APPS = [
